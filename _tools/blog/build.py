@@ -148,9 +148,9 @@ def head(title: str, desc: str, canonical: str, *, og_type="website", image=None
     return "\n".join(out)
 
 
-HEADER = """<body class="blog-body">
+HEADER = """<body class="blog-body"><style>.skip-link{position:absolute;left:-9999px;top:8px;z-index:10000;padding:10px 16px;background:#111;color:#fff;font-weight:700;border-radius:6px;text-decoration:none}.skip-link:focus{left:8px}</style><a class="skip-link" href="#main">본문 바로가기</a>
 <!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5MKCW6RM"
+<noscript><iframe title="Google Tag Manager" src="https://www.googletagmanager.com/ns.html?id=GTM-5MKCW6RM"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 <header class="header scrolled" id="header">
@@ -273,7 +273,7 @@ def build_lists(posts: list[dict], base: str, title: str, desc: str, active_cat:
         body = (
             head(f"{page_title} | 나이노트", desc, SITE + url, jsonld=ld, prev_url=prev_url, next_url=next_url)
             + "\n" + HEADER.replace("{play}", play_link("blog_header", "list"))
-            + f'\n<main class="blog-main"><div class="container">'
+            + f'\n<main id="main" class="blog-main"><div class="container">'
             f'<header class="blog-hero"><p class="blog-kicker">나이노트 블로그</p><h1>{e(title)}</h1><p>{e(desc)}</p></header>'
             + (CATEGORY_INTRO.get(active_cat, "") if active_cat else "")
             + category_nav(active_cat)
@@ -381,7 +381,7 @@ def build_post(p: dict, posts: list[dict], idx: int) -> None:
         head(f"{p['title']} | {BLOG_NAME}", p["description"], SITE + url, og_type="article",
              image=img_abs, keywords=p["keywords"], jsonld=ld)
         + "\n" + HEADER.replace("{play}", play_link("blog_header", p["slug"]))
-        + '\n<main class="blog-main"><div class="container post-wrap">'
+        + '\n<main id="main" class="blog-main"><div class="container post-wrap">'
         + f'<nav class="crumbs" aria-label="현재 위치"><a href="/blog/">{BLOG_NAME}</a> › '
           f'<a href="/blog/category/{CATEGORIES[p["category"]]}/">{e(p["category"])}</a></nav>'
         + '<article class="post">'
