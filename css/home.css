@@ -381,6 +381,8 @@ a.tile:hover .t-bg { transform: scale(1.04); }
 .t-en .bar-nav a[lang="ko"] { color: var(--muted); }
 .t-en .nai-acts .btn { flex-basis: 100%; }
 .t-en .cell b { font-size: clamp(16px, 1.5vw, 22px); } /* +82 전화번호가 641 폭 세 칸에서 넘치지 않게 */
+/* 신고 · 출원 다섯 칸(L-958 · 2026-12-01): 넓은 화면에서 한 줄 다섯 칸 · 1100 이하는 원래 두 칸 · 한 칸 */
+@media (min-width: 1101px) { .t-en .co-trust { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
 
 /* ---------- 움직임(글은 늘 보이고, 자바스크립트가 있을 때만 들어옴) ---------- */
 .js [data-r] { opacity: 0; transform: translateY(24px); transition: opacity .7s var(--ease), transform .7s var(--ease); transition-delay: calc(var(--i, 0) * 75ms); }
