@@ -13,7 +13,7 @@
 - [콩닥하루](https://www.telos.it.kr/apps/kongdak-haru/): 물 한 잔, 창문 열기 같은 작은 할 일을 하면 펫이 힘을 얻어 여행을 다녀오는 안드로이드 앱. 기분 기록과 마음 일기도 함께합니다.
 - [순환체력 코치](https://www.telos.it.kr/apps/police-fitness/): 경찰 순환식 체력검사를 혼자 준비하는 분을 위한 안드로이드 훈련 앱. 주차별 계획, 구간 타이머, 내 기록으로 약한 종목 짚기.
 - [백 살 감나무](https://www.telos.it.kr/lab/gamnamu/): 부모님 연세와 1년에 뵙는 횟수를 넣으면 100세까지 앞으로 몇 번 더 뵐 수 있는지 감나무로 헤아려 드리는 웹 도구.
-- [IF (working title) · 영어 소개](https://www.telos.it.kr/en/if/): 주식회사 텔로스가 개발 중인 대체역사 인생 게임(가제 · 성인 플레이어용). 스팀 · 영어 먼저를 계획하며 가격 · 출시일 · 다른 플랫폼은 알린 바 없습니다.
+- [IF (working title) · 영어 소개](https://www.telos.it.kr/en/if/): 주식회사 텔로스가 개발 중인 대체역사 인생 게임(가제 · 성인 플레이어용). 영어판을 먼저 계획하며 가격 · 출시일 · 플랫폼은 알린 바 없습니다.
 - [TELOS Co., Ltd. (English)](https://www.telos.it.kr/en/): 영어 회사 소개.
 - 크레스트(sellsignal.kr · sellsignal.net)는 강윤혁 대표의 개인사업 「나온」이 운영하는 주식 매도 신호 구독 서비스이며, 주식회사 텔로스의 서비스가 아닙니다.
 - [공지사항](https://www.telos.it.kr/notice.html)
