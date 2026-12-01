@@ -85,9 +85,9 @@ TEXT = {
     },
 }
 
-HEADER_EN = """<body class="blog-body">
+HEADER_EN = """<body class="blog-body"><style>.skip-link{position:absolute;left:-9999px;top:8px;z-index:10000;padding:10px 16px;background:#111;color:#fff;font-weight:700;border-radius:6px;text-decoration:none}.skip-link:focus{left:8px}</style><a class="skip-link" href="#main">Skip to main content</a>
 <!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5MKCW6RM"
+<noscript><iframe title="Google Tag Manager" src="https://www.googletagmanager.com/ns.html?id=GTM-5MKCW6RM"
 height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Manager"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 <header class="header scrolled" id="header">
@@ -193,7 +193,7 @@ def render(spec: dict) -> str:
     mail = f'<a href="mailto:contact@telos.it.kr?subject={e(slug)}">contact@telos.it.kr</a>'
     note = T["note"].format(mail=mail)
     body = f"""
-<main class="lab">
+<main id="main" class="lab">
   <p class="eyebrow">{e(spec.get("eyebrow", T["eyebrow"]))}</p>
   <h1>{e(spec["headline"])}</h1>
   <p class="lead">{e(spec["desc"])}</p>
