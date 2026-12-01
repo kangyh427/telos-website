@@ -1,50 +1,16 @@
 <!DOCTYPE html>
 <!--
 ================================================================================
- 파일명: index.html
- 저장소 경로: kangyh427/telos-website/index.html  (로컬 C:\TELOS\telos-website\index.html)
- 설명: 나이노트(옛 이름 텔로스 케어) 전용 랜딩 페이지 — 부모님 걷기 건강
- 버전: 2.6.0
- 작성일: 2026.07.10
- 도메인: https://www.telos.it.kr
- 작성자: 강윤혁
- 변경이력:
-   - 2026.10.22 (v2.6.0): 피그마 시안(홈페이지 디자인 개선) 디자인 언어 반영 · 어두운 남색 헤더와 히어로
-                          / 히어로 2단(왼쪽 글 + 오른쪽 사진 카드와 떠 있는 카드 둘) · 체크 세 줄
-                          / 문구는 기존 그대로(시안의 점수·% 수치는 넣지 않음 · 소비자 화면 규칙)
-                          / body.home 으로 범위를 묶어 블로그 등 같은 CSS 를 쓰는 쪽은 그대로
-                          / 아래 구간도 같은 언어로(둥근 흰 카드 · 민트 번호 · 신뢰 숫자 남색 블록 · FAQ 동그라미 단추)
-   - 2026.10.05 (v2.5.0): IR v86 기준 개편 — 히어로 「부모님 걷기 건강」 · 문제(740만·89.7%·평생 세 번)
-                          / 걷기 건강 게이지 섹션 신설(images/walk-health.jpg = 자녀 앱 실제 화면)
-                          / 걸으며 멈추면 묻는 안전 기능 서술 삭제(2026-09-23 앱에서 걷어냄)
-                          / 비교·대상별·신뢰·FAQ 를 IR 내용으로 갱신 · 소비자 화면 규칙(결과만) 적용
-   - 2026.07.10 (v2.4.0): 로고 정리 — 이미지에 인쇄돼 있던 "주식회사 텔로스" 글자를
-                          잘라낸 TELOS-only 로고로 교체(logo.png=네이비/logo_white.png=흰색).
-                          / 헤더·회사소개 로고를 존재하지 않던 logo_black.png → logo.png 로 교체(깨진 이미지 해결)
-                          / 회사소개 섹션의 "COMPANY" 라벨 및 "주식회사 텔로스" 제목 삭제
-                          / 로고 비율(4.635:1)에 맞춰 각 img width·height 재지정(왜곡 방지)
-                          / (CSS 연동) 헤더 상시 흰 배경 고정 + 로고 확대 + 푸터 글자 순백색화
-   - ~ v1.7.0 : 주식회사 텔로스 회사 소개형 사이트 (about/business/products/notice)
-   - 2026.07.10 (v2.3.0): 헤더 로고 이미지 1개로 통일(중복 노출 버그 제거)
-                          + 필터로 색 전환(히어로=흰색/스크롤=네이비)
-                          / friends.jpg.jpg → friends.jpg 경로 반영
-                          / 사진 배너 3곳 설명 줄바꿈을 지정 지점(<br>)으로 고정
-                          / 본문 사진 배너 3곳 추가: friends.jpg.jpg(사회 재연결)·
-                            products-bg.jpg(간편 도입)·about-bg.jpg(회사 철학)
-                          / 비교 섹션 배경에 business-bg.jpg 적용(네이비 틴트)
-                          / 회사소개 로고 logo_black, 푸터 로고 logo_white 로 경로 정정
-                          / 흰 여백이 많던 구간을 사진으로 분절해 시각적 리듬 확보
-   - 2026.07.10 (v2.0.0): 텔로스 케어 전용 랜딩으로 전면 개편
-                          / 회사 일반 섹션(사업영역/제품목록/공고) 제거
-                          / flopin·CREST 카드 및 외부 링크 제거
-                          / 기획서(텔로스케어_홈페이지_기획서) 4·6·7절 기반 12섹션 구성
-                          / 히어로→문제→솔루션(선제발화 플로우)→특장점4→경쟁차별
-                            →대상별→신뢰·실증→도입절차→FAQ→회사소개→CTA→푸터
-                          / 요금 정책 미기재(지시), 복지관명·자문위원 성함 미기재(지시)
-                          / 문의 수신경로 기존 유지: contact@telos.it.kr 이메일 모달 재사용
-                          / 개인정보처리방침(privacy.html)·이용약관(terms.html) 링크 추가
-                          / 모달/폰트/디자인 토큰은 기존 자산 재사용
- 참고: CSS는 css/style.css, 인터랙션은 js/main.js 로 분리 (본 파일에 인라인 로직 없음)
+ 파일명: index.html · 주식회사 텔로스 회사 첫 화면
+ 버전: 3.1.0 · 2026-12-01 전면 개편 · 15:33 대표 바로잡음 「텔로스 메인 페이지 · 각 버튼, 각 박스 · 나이노트 노인 색깔만 있는게 아니라」
+ - 첫 화면 = 사업마다 박스 하나(나이노트 · IF 게임 · 콩닥하루 · 순환체력 코치 · 백 살 감나무 · 크레스트 주식 앱 · 주식 강의 · 일 맡기기)
+ - 색은 회사 남색 · 파랑이 바탕이고 박스마다 그 사업의 색(나이노트 청록은 나이노트 칸에만)
+ - 크레스트 · 주식 강의는 대표 개인사업 「나온」 운영(F-042) · 앱 · 강의 사실은 sellsignal.kr 공개 쪽(2026-12-01 열람) · 고지 문구는 붙이지 않음(크레스트 수첩 L-335 · L-427)
+ - 옛 나이노트 상세는 /nainote/ 로 옮김(내용 그대로) · 블로그 · 앱 쪽 주소는 그대로
+ - 옛 닻(#solution · #audience · #faq · #company · #contact)은 이 쪽에도 남겨 옛 링크가 끊기지 않게
+ - 누름 세기(js/click-count.js · PR #21) · 본문 바로가기 · 태그 관리자 틀 이름(PR #22) 유지
+ - 꽃집은 넣지 않음(대표 지시) · 크레스트는 대표 개인사업 「나온」 운영으로 따로 밝힘(F-042)
+ 스타일: css/home.css · 움직임: js/home.js
 ================================================================================
 -->
 <html lang="ko">
@@ -64,820 +30,474 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   gtag('js', new Date());
   gtag('config', 'G-RXELWTCRMJ', {'allow_google_signals': false, 'allow_ad_personalization_signals': false});
 </script>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="naver-site-verification" content="828c3198f1829793874edb64897609ae26d4cc54" />
-    <meta name="description" content="주식회사 텔로스의 나이노트는 노인 걷기를 매일 재어, 달라진 걸음을 자녀에게 알려 드립니다. 부모님 건강을 걸음으로 살피세요.">
-    <meta name="keywords" content="텔로스, 나이노트, 부모님 건강, 노인 걷기, 주식회사 텔로스, 부모님 걷기 건강">
-    <meta name="author" content="주식회사 텔로스">
+<script>document.documentElement.classList.add('js');</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="naver-site-verification" content="828c3198f1829793874edb64897609ae26d4cc54" />
+<title>주식회사 텔로스 | 나이노트 · IF 게임 · 앱 · 웹 개발</title>
+<meta name="description" content="주식회사 텔로스는 부모님 걷기 앱 나이노트, 콩닥하루 · 순환체력 코치 앱, 백 살 감나무를 만들었고 게임 IF(가제)를 개발하며, 앱 · 웹 · 업무 자동화를 맡아 만듭니다. 나이노트는 무료입니다.">
+<meta name="keywords" content="주식회사 텔로스, 텔로스, TELOS, 나이노트, 콩닥하루, 순환체력 코치, 백 살 감나무, IF 게임, 앱 개발, 업무 자동화, 엑셀 매크로">
+<meta name="author" content="주식회사 텔로스">
+<link rel="canonical" href="https://www.telos.it.kr/">
+<link rel="alternate" hreflang="ko" href="https://www.telos.it.kr/">
+<link rel="alternate" hreflang="en" href="https://www.telos.it.kr/en/">
+<link rel="alternate" hreflang="x-default" href="https://www.telos.it.kr/en/">
+<meta name="robots" content="index, follow">
 
-    <!-- Open Graph (SNS 공유 시 미리보기) -->
-    <meta property="og:title" content="나이노트 | 부모님 건강, 노인 걷기 기록 · 주식회사 텔로스">
-    <meta property="og:description" content="주식회사 텔로스의 나이노트는 노인 걷기를 매일 재어, 달라진 걸음을 자녀에게 알려 드립니다. 부모님 건강을 걸음으로 살피세요.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://www.telos.it.kr">
-    <meta property="og:image" content="https://www.telos.it.kr/images/hero.jpg">
-    <meta property="og:image:alt" content="나이노트 · 부모님 건강과 노인 걷기 · 주식회사 텔로스">
-    <meta property="og:site_name" content="나이노트 · 주식회사 텔로스">
-    <meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="주식회사 텔로스 | 나이노트 · IF 게임 · 앱 · 웹 개발">
+<meta property="og:description" content="나이노트 · 콩닥하루 · 순환체력 코치 · 백 살 감나무 · 개발 중인 게임 IF(가제), 그리고 앱 · 웹 · 업무 자동화 외주. 나이노트는 무료입니다.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.telos.it.kr/">
+<meta property="og:image" content="https://www.telos.it.kr/images/og-telos.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="주식회사 텔로스가 하는 일 · 사업마다 색이 다른 박스 판">
+<meta property="og:site_name" content="주식회사 텔로스">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="주식회사 텔로스 | 나이노트 · IF 게임 · 앱 · 웹 개발">
+<meta name="twitter:description" content="나이노트 · 콩닥하루 · 순환체력 코치 · 백 살 감나무 · 개발 중인 게임 IF(가제), 그리고 앱 · 웹 · 업무 자동화 외주.">
+<meta name="twitter:image" content="https://www.telos.it.kr/images/og-telos.jpg">
+<meta name="twitter:image:alt" content="주식회사 텔로스가 하는 일">
 
-    <!-- Twitter 카드(트위터/X 공유 미리보기) -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="나이노트 | 부모님 건강, 노인 걷기 기록 · 주식회사 텔로스">
-    <meta name="twitter:description" content="주식회사 텔로스의 나이노트는 노인 걷기를 매일 재어, 달라진 걸음을 자녀에게 알려 드립니다. 부모님 건강을 걸음으로 살피세요.">
-    <meta name="twitter:image" content="https://www.telos.it.kr/images/hero.jpg">
-
-    <!-- 검색엔진 표준 URL(중복 색인 방지) -->
-    <link rel="canonical" href="https://www.telos.it.kr/">
-    <meta name="robots" content="index, follow">
-
-    <title>나이노트 | 부모님 건강, 노인 걷기 기록 · 주식회사 텔로스</title>
-
-    <!-- 구조화 데이터(JSON-LD): 검색결과에 회사 정보가 리치하게 노출되도록 -->
-    <script type="application/ld+json">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
       "@type": "Organization",
+      "@id": "https://www.telos.it.kr/#org",
       "name": "주식회사 텔로스",
       "alternateName": ["텔로스", "TELOS", "TELOS Co., Ltd."],
-      "url": "https://www.telos.it.kr",
+      "url": "https://www.telos.it.kr/",
       "logo": "https://www.telos.it.kr/images/logo.png",
-      "description": "노인 걷기를 저절로 재어 부모님 건강을 걸음으로 살피는 '나이노트'를 만드는 주식회사 텔로스입니다. 걷기 능력의 유지·나아짐·줄어듦을 자녀에게 알려 드립니다.",
+      "description": "부모님 걷기 앱 나이노트, 콩닥하루 · 순환체력 코치 앱, 백 살 감나무를 만들었고 게임 IF(가제)를 개발하며, 앱 · 웹 · 업무 자동화를 맡아 만드는 회사입니다.",
       "email": "contact@telos.it.kr",
-      "address": {
-        "@type": "PostalAddress",
-        "addressRegion": "세종특별자치시",
-        "addressCountry": "KR"
-      }
+      "telephone": "+82-507-1393-5864",
+      "founder": {"@type": "Person", "name": "강윤혁"},
+      "address": {"@type": "PostalAddress", "addressRegion": "세종특별자치시", "addressCountry": "KR"}
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.telos.it.kr/#site",
+      "name": "주식회사 텔로스",
+      "url": "https://www.telos.it.kr/",
+      "inLanguage": "ko-KR",
+      "publisher": {"@id": "https://www.telos.it.kr/#org"}
     }
-    </script>
+  ]
+}
+</script>
 
-    <!-- Pretendard 한글 폰트 (CDN) — 기존 자산 유지 -->
-    <link rel="stylesheet" as="style" crossorigin
-          href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-
-    <!-- 메인 스타일시트 -->
-    <link rel="stylesheet" href="css/style.css?v=20261022b">
-
-    <!-- Favicon (추후 로고 제작 후 교체) -->
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' font-weight='bold'>T</text></svg>">
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+<link rel="stylesheet" href="/css/home.css?v=20261201c">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' font-weight='bold'>T</text></svg>">
 </head>
-<body class="home"><style>.skip-link{position:absolute;left:-9999px;top:8px;z-index:10000;padding:10px 16px;background:#111;color:#fff;font-weight:700;border-radius:6px;text-decoration:none}.skip-link:focus{left:8px}</style><a class="skip-link" href="#hero">본문 바로가기</a>
+<body class="t-home"><style>.skip-link{position:absolute;left:-9999px;top:8px;z-index:10000;padding:10px 16px;background:#111;color:#fff;font-weight:700;border-radius:6px;text-decoration:none}.skip-link:focus{left:8px}</style><a class="skip-link" href="#hero">본문 바로가기</a>
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe title="Google Tag Manager" src="https://www.googletagmanager.com/ns.html?id=GTM-5MKCW6RM"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 
-    <!-- ============================================================ -->
-    <!-- HEADER: 상단 네비게이션 바 (첫 화면은 어두운 남색 · 흰 로고)  -->
-    <!-- ============================================================ -->
-    <header class="header" id="header">
-        <div class="header-inner">
-            <a href="#hero" class="logo" aria-label="나이노트 홈">
-                <img src="images/logo_white.png" alt="주식회사 텔로스 TELOS" class="logo-img" width="213" height="46">
-            </a>
+<header class="bar">
+  <div class="bar-in">
+    <a class="bar-logo" href="/" aria-label="주식회사 텔로스 첫 화면">
+      <img src="/images/logo.png" alt="주식회사 텔로스 TELOS" width="213" height="46">
+    </a>
+    <nav class="bar-nav" id="barNav" aria-label="주요 메뉴">
+      <ul>
+        <li><a href="/nainote/">나이노트</a></li>
+        <li><a href="#apps">앱</a></li>
+        <li><a href="#if">IF 게임</a></li>
+        <li><a href="#stock">주식</a></li>
+        <li><a href="#work">일 맡기기</a></li>
+        <li><a href="/blog/">걷기 이야기</a></li>
+        <li><a href="#company">회사 소개</a></li>
+        <li><a href="/en/" lang="en" hreflang="en">English</a></li>
+      </ul>
+    </nav>
+    <a class="btn bar-cta" href="#contact">문의하기</a>
+    <button class="bar-toggle" id="barToggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="barNav"><span></span><span></span><span></span></button>
+  </div>
+</header>
 
-            <nav class="nav" id="nav" aria-label="주요 메뉴">
-                <ul class="nav-list">
-                    <li><a href="#solution">서비스 소개</a></li>
-                    <li><a href="blog/">걷기 이야기</a></li>
-                    <li><a href="#audience">대상·도입 안내</a></li>
-                    <li><a href="#faq">FAQ</a></li>
-                    <li><a href="#company">회사 소개</a></li>
-                </ul>
-            </nav>
-
-            <button type="button" class="btn btn-primary btn-sm header-cta js-contact-open"
-                    data-contact-topic="general" aria-label="문의하기">
-                문의하기
-                <svg class="btn-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-            </button>
-
-            <button class="nav-toggle" id="navToggle" aria-label="메뉴 열기" aria-expanded="false">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-        </div>
-    </header>
-
-    <!-- ============================================================ -->
-    <!-- ① HERO: 한 줄 메시지 + 대표 CTA                              -->
-    <!-- ============================================================ -->
-    <section class="hero" id="hero">
-        <div class="hero-glow" aria-hidden="true"></div>
-
-        <div class="hero-inner">
-            <div class="hero-content">
-                <p class="hero-tagline">NAINOTE · PARENTS' WALKING HEALTH</p>
-                <h1 class="hero-title">
-                    나이 들며 달라지는 걸음,<br>
-                    <span class="hero-title-accent">이제 자녀가 알아봅니다</span>
-                </h1>
-                <p class="hero-subtitle">
-                    <span class="kbr">나이노트는 부모님의 걷기를 매일 재어 그분의 평소와 비교하고,</span>
-                    <span class="kbr">달라지면 자녀에게 알려 드립니다.</span>
-                    <span class="kbr">부모님은 폰만 지니고 다니시면 됩니다.</span>
-                </p>
-                <div class="hero-actions">
-                    <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.naoncare&amp;referrer=utm_source%3Dtelos_home%26utm_medium%3Dweb%26utm_campaign%3Dhome_elder_top" target="_blank" rel="noopener noreferrer">
-                        어르신 앱 받기
-                        <svg class="btn-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-                    </a>
-                    <a class="btn btn-ghost" href="https://play.google.com/store/apps/details?id=com.naoncare.guardian&amp;referrer=utm_source%3Dtelos_home%26utm_medium%3Dweb%26utm_campaign%3Dhome_guardian_top" target="_blank" rel="noopener noreferrer">
-                        자녀 앱 받기
-                    </a>
-                </div>
-                <p class="hero-install-link" style="margin-top:14px;font-size:15px;"><a href="/install-parents/?utm_source=telos_home&amp;utm_medium=web&amp;utm_campaign=home_to_install" style="color:var(--color-mint);text-decoration:underline;text-underline-offset:3px;">부모님 폰에 깔아 드리는 법 한 장 보기 (무료입니다)</a></p>
-                <ul class="hero-checks" aria-label="나이노트의 세 가지 약속">
-                    <li>전용 기기 없이</li>
-                    <li>누르실 것 없이</li>
-                    <li>그분의 평소와 비교해</li>
-                </ul>
-            </div>
-
-            <!-- 오른쪽: 사진 카드 + 떠 있는 카드 둘(자녀 앱이 보여 드리는 것을 글로만 · 수치 없음) -->
-            <div class="hero-visual">
-                <figure class="hero-photo">
-                    <img src="images/closing.jpg" alt="바닷가 벤치에 나란히 앉아 쉬시는 어르신 두 분의 뒷모습" width="1920" height="1280" fetchpriority="high">
-                </figure>
-                <div class="hero-chip hero-chip-top" aria-hidden="true">
-                    <span class="hero-chip-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>
-                    </span>
-                    <span class="hero-chip-text">
-                        <small>오늘 걸음</small>
-                        <b>저절로 쌓여요</b>
-                    </span>
-                </div>
-                <div class="hero-chip hero-chip-bottom" aria-hidden="true">
-                    <span class="hero-chip-text">
-                        <small>부모님 걷기 건강</small>
-                        <b>유지</b>
-                    </span>
-                    <span class="hero-chip-ring"></span>
-                </div>
-            </div>
-        </div>
-
-        <div class="hero-scroll-hint" aria-hidden="true">
-            <div class="scroll-line"></div>
-            <span>SCROLL TO DISCOVER</span>
-        </div>
-    </section>
-
-    <!-- ============================================================ -->
-    <!-- ② 문제 정의: 독거노인 고립·돌봄 공백 (담담하게)             -->
-    <!-- ============================================================ -->
-    <section class="section problem" id="problem">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-label">THE PROBLEM</span>
-                <h2 class="section-title">부모님은<br>기다려 주지 않습니다</h2>
-                <p class="section-lead">부모님의 걷기와 건강은 어느새, 나도 모르게 달라집니다.</p>
-            </div>
-
-            <div class="problem-grid reveal">
-                <article class="problem-card">
-                    <p class="problem-card-stat">약 740만 명</p>
-                    <h3 class="problem-card-title">어느새, 나도 모르게</h3>
-                    <p class="problem-card-desc">
-                        운동이 부족한 65세 이상 부모님입니다.
-                        나이가 들수록 더 부족해집니다(19~64세 53.9% → 65세 이상 66.8%).
-                    </p>
-                    <p class="problem-card-src">국가데이터처 2026 고령자통계 · 대한의사협회지 2022</p>
-                </article>
-                <article class="problem-card">
-                    <p class="problem-card-stat">89.7%</p>
-                    <h3 class="problem-card-title">늘 살펴봐야 하지만</h3>
-                    <p class="problem-card-desc">
-                        65세 이상 부모님 열 분 중 아홉 분은 자녀와 떨어져 사십니다.
-                        자녀가 매일 곁에서 볼 수 없습니다.
-                    </p>
-                    <p class="problem-card-src">보건복지부 2023년도 노인실태조사</p>
-                </article>
-                <article class="problem-card">
-                    <p class="problem-card-stat">평생 세 번</p>
-                    <h3 class="problem-card-title">느린 변화는 알아채기 어렵습니다</h3>
-                    <p class="problem-card-desc">
-                        걷는 힘과 균형을 보는 노인신체기능검사는 66·70·80세에만 합니다.
-                        그 사이의 느린 변화는 어디에도 남지 않습니다.
-                    </p>
-                    <p class="problem-card-src">국민건강보험공단 일반건강검진 안내</p>
-                </article>
-            </div>
-            <p class="problem-note">
-                검사와 검사 사이의 빈칸을, 나이노트가 매일 채웁니다.
-            </p>
-        </div>
-    </section>
-
-    <!-- ============================================================ -->
-    <!-- ③ 솔루션: 나이노트란 + 저절로 재는 4단계 흐름            -->
-    <!-- ============================================================ -->
-    <section class="section solution" id="solution">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-label">THE SOLUTION</span>
-                <h2 class="section-title">부모님은<br>아무것도 안 하셔도 됩니다</h2>
-                <p class="section-lead">
-                    <span class="kbr">앱을 켜지 않아도, 시작 버튼을 누르지 않아도 됩니다.</span>
-                    <span class="kbr">폰을 지니고 계시면 걸음이 저절로 쌓이고,</span>
-                    <span class="kbr">밖에서 걸으시면 <b>산책인 것을 앱이 스스로 알아봅니다.</b></span>
-                    <span class="kbr">걷기 · 자동 기록 · 자녀의 응원 · 걷기 건강이</span>
-                    <span class="kbr">다시 다음 걷기로 이어집니다.</span>
-                </p>
-            </div>
-
-            <!-- 저절로 재고 전하는 4단계 흐름 -->
-            <ol class="flow reveal" aria-label="나이노트 작동 흐름">
-                <li class="flow-step">
-                    <span class="flow-num">1</span>
-                    <h3 class="flow-title">저절로 셉니다</h3>
-                    <p class="flow-desc">폰을 지니고 계시면 됩니다. 앱을 켜지 않아도 하루 걸음이 쌓입니다.</p>
-                </li>
-                <li class="flow-step">
-                    <span class="flow-num">2</span>
-                    <h3 class="flow-title">산책을 알아봅니다</h3>
-                    <p class="flow-desc">밖에서 걸으신 것을 스스로 알아채 시작·멈춤·마침과 거리를 기록하고, 차로 이동하신 구간은 덜어 냅니다.</p>
-                </li>
-                <li class="flow-step">
-                    <span class="flow-num">3</span>
-                    <h3 class="flow-title">걷기 건강을 봅니다</h3>
-                    <p class="flow-desc">그분의 평소와 비교해 걷기 능력이 나아졌는지, 유지되는지, 줄었는지 알려 드립니다.</p>
-                </li>
-                <li class="flow-step">
-                    <span class="flow-num">4</span>
-                    <h3 class="flow-title">자녀가 응원합니다</h3>
-                    <p class="flow-desc">자녀 앱에서 걷기 시작·마침 소식을 받고, 글이나 목소리로 응원하고, 걸으신 만큼 용돈을 보내실 수 있습니다.</p>
-                </li>
-            </ol>
-        </div>
-    </section>
-
-    <!-- ============================================================ -->
-    <!-- ③-2 걷기 건강: 게이지 (IR v86 4·5장)                 -->
-    <!-- 소비자 화면 규칙: 결과만 보이고 비교 기간·민감도는 적지 않는다 -->
-    <!-- ============================================================ -->
-    <section class="section health" id="health">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-label">WALKING HEALTH</span>
-                <h2 class="section-title">자녀 앱을 열면 맨 위에,<br>부모님 걷기 건강</h2>
-                <p class="section-lead">
-                    <span class="kbr">평균적인 어르신이 아니라 <b>그분의 평소</b>가 기준입니다.</span>
-                    <span class="kbr">어르신은 누르실 것이 없습니다.</span>
-                </p>
-            </div>
-
-            <div class="health-wrap reveal">
-                <figure class="health-shot">
-                    <img src="images/walk-health.jpg" alt="자녀 앱의 부모님 걷기 건강 게이지 화면 — 바늘이 유지를 가리킨다" width="600" height="1020" loading="lazy">
-                    <figcaption>자녀 앱 실제 화면</figcaption>
-                </figure>
-
-                <div class="health-body">
-                    <ul class="health-states" aria-label="걷기 건강 네 가지 판정">
-                        <li class="health-state is-up"><b>나아짐</b><span>평소보다 힘차게 걸으신 주</span></li>
-                        <li class="health-state is-keep"><b>유지</b><span>평소와 비슷한 주</span></li>
-                        <li class="health-state is-down"><b>줄어듦</b><span>평소보다 걷기가 줄어든 주</span></li>
-                        <li class="health-state is-rest"><b>쉬어 가요</b><span>비·더위·나들이가 많았던 주</span></li>
-                    </ul>
-
-                    <h3 class="health-subtitle">다섯 가지 걷기로 봅니다</h3>
-                    <ul class="health-items">
-                        <li><b>걷는 속도</b>산책하실 때의 빠르기</li>
-                        <li><b>걸음 박자</b>1분에 몇 걸음</li>
-                        <li><b>한 번에 걷는 시간</b>쉬지 않고 이어 걸은 시간</li>
-                        <li><b>걸음 고르기</b>걸음 간격이 고른가</li>
-                        <li><b>바깥 나들이</b>집 밖으로 나가신 날</li>
-                    </ul>
-
-                    <div class="health-note">
-                        <h3 class="health-subtitle">비 온 주의 &ldquo;줄어듦&rdquo;은 틀린 알림입니다</h3>
-                        <p>비·눈·폭염·한파, 먼 나들이와 외박, 오르막 길처럼 그분에게 드문 날을 헤아려,
-                        그런 주에는 &ldquo;쉬어 가요&rdquo;로 판정을 쉽니다. 걷기가 줄어든 까닭이 날씨라면
-                        자녀분이 괜한 걱정을 하지 않도록요.</p>
-                    </div>
-
-                    <p class="health-foot">의학적 판정은 아닙니다. 질병이나 위험을 말하지 않고, 그분의 평소와 비교한 방향만 보여 드립니다.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ============================================================ -->
-    <!-- ④ 특장점: 핵심 기능 카드 4개                                 -->
-    <!-- ============================================================ -->
-    <!-- ============================================================ -->
-    <!-- [사진 배너 A] 사회 재연결 (friends.jpg.jpg)                  -->
-    <!-- ============================================================ -->
-    <section class="band" aria-label="사회 재연결">
-        <div class="band-bg" style="background-image: url('images/friends.jpg');"></div>
-        <div class="band-overlay band-overlay-warm"></div>
-        <div class="container">
-            <h2 class="band-title">한 걸음이, 다시 바깥으로</h2>
-            <p class="band-desc">
-걷는 일은 몸에만 좋은 것이 아닙니다.<br>
-                밖으로 나서는 하루가 이웃과 지역사회로 다시 이어집니다.
-            </p>
-        </div>
-    </section>
-
-    <section class="section features" id="features">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-label">WHY NAINOTE</span>
-                <h2 class="section-title">나이노트가 특별한 이유</h2>
-            </div>
-
-            <div class="feature-grid reveal">
-                <article class="feature-card">
-                    <div class="feature-icon" aria-hidden="true">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-                    </div>
-                    <h3 class="feature-title">켜지 않아도 쌓이는 걸음</h3>
-                    <p class="feature-desc">
-                        앱을 켜지 않아도, 시작 버튼을 누르지 않아도 됩니다.
-                        폰을 지니고 계시면 하루 걸음이 저절로 쌓입니다.
-                    </p>
-                </article>
-
-                <article class="feature-card">
-                    <div class="feature-icon" aria-hidden="true">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-                    </div>
-                    <h3 class="feature-title">차와 걷기를 가려 잽니다</h3>
-                    <p class="feature-desc">
-                        걸음 센서, 이동 속도, 구글 활동 인식 세 가지를 함께 보아
-                        차·버스로 이동하신 구간과 폰이 흔들린 것을 걷기에서 덜어 냅니다.
-                    </p>
-                </article>
-
-                <article class="feature-card">
-                    <div class="feature-icon" aria-hidden="true">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
-                    </div>
-                    <h3 class="feature-title">부모님 걷기 건강</h3>
-                    <p class="feature-desc">
-                        걷는 속도·걸음 박자·걸음 고르기 등을 그분의 평소와 비교해
-                        나아짐·유지·줄어듦으로 알려 드립니다.
-                    </p>
-                </article>
-
-                <article class="feature-card">
-                    <div class="feature-icon" aria-hidden="true">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg>
-                    </div>
-                    <h3 class="feature-title">자녀의 응원과 용돈</h3>
-                    <p class="feature-desc">
-                        걷기 시작·마침 소식이 자녀 앱에 오고, 글이나 목소리로 응원을 보내실 수 있습니다.
-                        걸으신 만큼 자녀분이 직접 용돈을 보내실 수도 있습니다.
-                    </p>
-                </article>
-            </div>
-        </div>
-    </section>
-
-    <!-- ============================================================ -->
-    <!-- ⑤ 경쟁 대비 차별 (형태별 한계 → 우리 강점, 실명 미기재)     -->
-    <!-- ============================================================ -->
-    <section class="section compare" id="compare">
-        <div class="section-bg" style="background-image: url('images/business-bg.jpg');"></div>
-        <div class="compare-tint"></div>
-        <div class="container">
-            <div class="section-header">
-                <span class="section-label section-label-light">HOW WE DIFFER</span>
-                <h2 class="section-title section-title-light">어르신이 실제로 쓰실 수 있게<br>만들었습니다</h2>
-            </div>
-
-            <div class="compare-grid reveal">
-                <article class="compare-card">
-                    <span class="compare-type">걸음 수 리워드 앱</span>
-                    <p class="compare-limit">걸음 수만 셉니다. 챌린지가 끝나면 기록도 끝납니다.</p>
-                    <p class="compare-ours">나이노트는 <b>걷는 모습의 변화</b>를 그분의 평소와 비교합니다.</p>
-                </article>
-                <article class="compare-card">
-                    <span class="compare-type">기기 대여형 건강관리</span>
-                    <p class="compare-limit">정해진 기간만 기기를 빌려 쓰고 반납해야 합니다.</p>
-                    <p class="compare-ours">나이노트는 <b>쓰시던 폰 하나로, 기간 없이</b> 이어집니다.</p>
-                </article>
-                <article class="compare-card">
-                    <span class="compare-type">보행 분석 기능</span>
-                    <p class="compare-limit">특정 기종 전용이거나, 본인만 결과를 봅니다.</p>
-                    <p class="compare-ours">나이노트는 <b>갤럭시에서 조작 없이</b> 재고 자녀에게 전합니다.</p>
-                </article>
-                <article class="compare-card">
-                    <span class="compare-type">안부 확인 앱</span>
-                    <p class="compare-limit">움직임이나 위치만 알려 줄 뿐, 걷기의 변화는 남지 않습니다.</p>
-                    <p class="compare-ours">나이노트는 <b>걷기 건강과 가족의 응원·용돈</b>으로 다시 걷게 합니다.</p>
-                </article>
-            </div>
-        </div>
-    </section>
-
-    <!-- ============================================================ -->
-    <!-- ⑥ 대상별 안내: 보호자(B2C) / 지자체·복지관(B2G)             -->
-    <!-- ============================================================ -->
-    <section class="section audience" id="audience">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-label">FOR YOU</span>
-                <h2 class="section-title">필요에 맞게 시작하세요</h2>
-            </div>
-
-            <div class="audience-grid reveal">
-                <article class="audience-card">
-                    <span class="audience-badge">보호자·자녀</span>
-                    <h3 class="audience-title">전화를 걸기 전에도, 오늘을 압니다</h3>
-                    <ul class="audience-points">
-                        <li>부모님 걷기가 나아지는지, 줄어드는지 <b>부모님 걷기 건강</b>에서 보십니다.</li>
-                        <li>밖에서 걷기 시작하시고 마치시면 알림이 옵니다.</li>
-                        <li>글이나 목소리로 응원을 보내고, 걸으신 만큼 용돈을 보내실 수 있습니다. 돈은 저희가 맡지 않습니다.</li>
-                        <li>부모님 한 분에 자녀 여럿이 함께 연결할 수 있습니다.</li>
-                        <li><b>부모님은 아무것도 안 하셔도 됩니다.</b></li>
-                    </ul>
-                    <a class="btn btn-primary btn-block" href="https://play.google.com/store/apps/details?id=com.naoncare.guardian&amp;referrer=utm_source%3Dtelos_home%26utm_medium%3Dweb%26utm_campaign%3Dhome_guardian_mid" target="_blank" rel="noopener noreferrer">
-                        자녀 앱 받기
-                    </a>
-                </article>
-
-                <article class="audience-card audience-card-dark">
-                    <span class="audience-badge">지자체·보건소·복지관</span>
-                    <h3 class="audience-title">사업이 끝난 뒤에도, 걷기 관리는 이어집니다</h3>
-                    <ul class="audience-points">
-                        <li>기기 대여형 건강관리 사업이 끝난 어르신도 쓰시던 폰으로 이어서 관리합니다.</li>
-                        <li>기관 전용 콘솔에서 지역 어르신의 걷기 현황과 요약 보고서를 봅니다.</li>
-                        <li>걸음이 재어진다는 것 자체가 &ldquo;오늘도 지내신다&rdquo;는 신호가 됩니다.</li>
-                        <li>전용 기기 없이, 이용자 단위로 도입합니다. 나라장터 입찰참가자격 등록을 마쳤습니다.</li>
-                    </ul>
-                    <button type="button" class="btn btn-primary btn-block js-contact-open" data-contact-topic="b2g">
-                        도입 문의하기
-                    </button>
-                </article>
-            </div>
-        </div>
-    </section>
-
-    <!-- ============================================================ -->
-    <!-- ⑧ 도입 절차 (요금 미기재 — 지시)                            -->
-    <!-- ============================================================ -->
-    <section class="section process" id="process">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-label">HOW TO START</span>
-                <h2 class="section-title">도입은 이렇게 진행됩니다</h2>
-            </div>
-
-            <ol class="process-list reveal" aria-label="도입 절차">
-                <li class="process-step">
-                    <span class="process-num">STEP 1</span>
-                    <h3 class="process-title">문의</h3>
-                    <p class="process-desc">보호자 또는 기관에서 도입 문의를 남깁니다.</p>
-                </li>
-                <li class="process-step">
-                    <span class="process-num">STEP 2</span>
-                    <h3 class="process-title">협의</h3>
-                    <p class="process-desc">이용 대상·규모·현장 환경을 함께 논의합니다.</p>
-                </li>
-                <li class="process-step">
-                    <span class="process-num">STEP 3</span>
-                    <h3 class="process-title">설치·온보딩</h3>
-                    <p class="process-desc">앱 설치와 초기 설정을 지원해 드립니다.</p>
-                </li>
-                <li class="process-step">
-                    <span class="process-num">STEP 4</span>
-                    <h3 class="process-title">운영·리포트</h3>
-                    <p class="process-desc">걸음이 쌓이기 시작하고, 자녀·담당자에게 전해집니다.</p>
-                </li>
-            </ol>
-
-            <div class="process-cta">
-                <button type="button" class="btn btn-primary js-contact-open" data-contact-topic="general">
-                    도입 문의하기
-                    <svg class="btn-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-                </button>
-            </div>
-        </div>
-    </section>
-
-    <!-- ============================================================ -->
-    <!-- ⑦ 신뢰·실증: 특허·상표·자문·실증 (성함/기관명 미기재)       -->
-    <!-- ============================================================ -->
-    <!-- ============================================================ -->
-    <!-- [사진 배너 B] 간편 도입 (products-bg.jpg)                    -->
-    <!-- ============================================================ -->
-    <section class="band" aria-label="간편한 도입">
-        <div class="band-bg" style="background-image: url('images/products-bg.jpg');"></div>
-        <div class="band-overlay"></div>
-        <div class="container">
-            <h2 class="band-title">전용 기기 없이, 앱 하나로</h2>
-            <p class="band-desc">
-새로 사실 것도, 차실 것도, 충전하실 것도 없습니다.<br>
-                쓰시던 폰에 앱을 깔면 오늘부터 걸음이 쌓입니다.
-            </p>
-        </div>
-    </section>
-
-    <section class="section trust" id="trust">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-label">TRUST &amp; EVIDENCE</span>
-                <h2 class="section-title">기술과 근거로<br>신뢰를 만듭니다</h2>
-            </div>
-
-            <!-- 신뢰 지표 배지(핵심 팩트 요약) -->
-            <div class="trust-stats reveal" aria-label="핵심 지표">
-                <div class="trust-stat">
-                    <span class="trust-stat-num">101<span class="trust-stat-unit">m</span></span>
-                    <span class="trust-stat-label">지도로 잰 100m 길을 앱이 잰 거리</span>
-                </div>
-                <div class="trust-stat">
-                    <span class="trust-stat-num">0<span class="trust-stat-unit">건</span></span>
-                    <span class="trust-stat-label">차 안 영상 시청 29분 동안 걷기로 오인</span>
-                </div>
-                <div class="trust-stat">
-                    <span class="trust-stat-num">4<span class="trust-stat-unit">인</span></span>
-                    <span class="trust-stat-label">의학·심리·시스템·보안 자문단</span>
-                </div>
-                <div class="trust-stat">
-                    <span class="trust-stat-num">0<span class="trust-stat-unit">번</span></span>
-                    <span class="trust-stat-label">어르신이 누르셔야 하는 횟수</span>
-                </div>
-            </div>
-
-            <div class="trust-grid reveal">
-                <article class="trust-card">
-                    <h3 class="trust-card-title">실제 길로 맞춰 봤습니다</h3>
-                    <p class="trust-card-desc">
-                        같은 출근길을 16번 걸어 지도 거리와 비교했고(93~104m · 가운데 101m),
-                        걸음 수는 같은 날 다른 걷기 앱과 같은 9,095보였습니다.
-                    </p>
-                    <p class="trust-card-meta">자체 실측 2026-10</p>
-                </article>
-                <article class="trust-card">
-                    <h3 class="trust-card-title">특허·상표 출원</h3>
-                    <p class="trust-card-desc">
-                        핵심 기술을 특허 출원했고, 회사 브랜드 &lsquo;텔로스 TELOS&rsquo; 상표를 출원했습니다.
-                    </p>
-                    <p class="trust-card-meta">특허 10-2025-0185553 · 상표 40-2026-0084603</p>
-                </article>
-                <article class="trust-card">
-                    <h3 class="trust-card-title">공식 신고·확인</h3>
-                    <p class="trust-card-desc">
-                        위치기반서비스사업 신고, SW사업자 신고, 벤처기업 확인, 소셜벤처 판별을 마쳤습니다.
-                    </p>
-                    <p class="trust-card-meta">위치기반서비스사업 제1557호 · SW사업자 B26-339650</p>
-                </article>
-                <article class="trust-card">
-                    <h3 class="trust-card-title">걸으신 길은 폰 안에만</h3>
-                    <p class="trust-card-desc">
-                        어느 길로 다녀오셨는지는 폰 안에만 남습니다.
-                        자녀분께는 걷기를 시작·멈춤·마치신 자리만 보여 드립니다.
-                    </p>
-                    <p class="trust-card-meta">이동 경로 비전송 · 35일 후 자동 삭제</p>
-                </article>
-            </div>
-        </div>
-    </section>
-
-
-    <!-- ============================================================ -->
-    <!-- ⑨ FAQ: 프라이버시·설치·정확도 등 우려 해소                  -->
-    <!-- ============================================================ -->
-    <!-- ============================================================ -->
-    <!-- [사진 배너 C] 회사 철학 (about-bg.jpg)                       -->
-    <!-- ============================================================ -->
-    <section class="band" aria-label="텔로스의 철학">
-        <div class="band-bg" style="background-image: url('images/about-bg.jpg');"></div>
-        <div class="band-overlay"></div>
-        <div class="container">
-            <h2 class="band-title">기술이 곁에 머무는 방식을 고민합니다</h2>
-            <p class="band-desc">
-                빠름을 넘어, 사람의 시간 옆에 의미 있게 자리하는 기술.<br>
-                그것이 텔로스가 나이노트를 만드는 이유입니다.
-            </p>
-        </div>
-    </section>
-
-    <section class="section faq" id="faq">
-        <div class="container container-narrow">
-            <div class="section-header">
-                <span class="section-label">FAQ</span>
-                <h2 class="section-title">자주 묻는 질문</h2>
-            </div>
-
-            <div class="faq-list reveal">
-                <details class="faq-item">
-                    <summary class="faq-q">부모님이 앱을 켜고 버튼을 누르셔야 하나요?</summary>
-                    <div class="faq-a">
-                        <p>아닙니다. <b>부모님은 아무것도 안 하셔도 됩니다.</b> 폰을 지니고
-                        계시면 하루 걸음이 저절로 쌓이고, 밖에서 걸으시면 앱이 스스로 산책인
-                        것을 알아채 시간과 거리를 기록합니다.</p>
-                    </div>
-                </details>
-                <details class="faq-item">
-                    <summary class="faq-q">걸어 다닌 길이 저희에게도 보이나요?</summary>
-                    <div class="faq-a">
-                        <p>보이지 않습니다. 걸으신 길(이동 경로)은 <b>부모님 폰 안에만</b>
-                        남고 저희 서버로도, 자녀분께도 보내지 않습니다. 35일이 지나면 폰에서
-                        자동으로 지워집니다. 자녀분께 가는 것은 걸음 수·거리·시간과
-                        걷기를 시작·멈춤·마치신 자리뿐입니다.</p>
-                    </div>
-                </details>
-                <details class="faq-item">
-                    <summary class="faq-q">차나 버스로 이동한 것도 걸은 걸로 세나요?</summary>
-                    <div class="faq-a">
-                        <p>덜어 냅니다. 걸음 센서, 이동 속도, 구글 활동 인식을 함께 보아
-                        사람이 걸은 것이 아닌 구간은 걷기에서 제외합니다. 차 안에서 폰으로
-                        영상을 29분 보는 동안 걷기로 잘못 센 것은 0건이었습니다.</p>
-                    </div>
-                </details>
-                <details class="faq-item">
-                    <summary class="faq-q">&ldquo;부모님 걷기 건강&rdquo;은 무엇을 보나요?</summary>
-                    <div class="faq-a">
-                        <p>걷는 속도, 걸음 박자, 한 번에 걷는 시간, 걸음 고르기, 바깥 나들이
-                        다섯 가지를 <b>그분의 평소</b>와 비교해
-                        &ldquo;나아짐·유지·줄어듦&rdquo;으로 알려 드립니다. 비·폭염이나 나들이가 많았던 주에는
-                        &ldquo;쉬어 가요&rdquo;로 판정을 쉽니다.</p>
-                    </div>
-                </details>
-                <details class="faq-item">
-                    <summary class="faq-q">아이폰에서도 쓸 수 있나요?</summary>
-                    <div class="faq-a">
-                        <p>지금은 갤럭시 등 안드로이드 폰에서 쓰실 수 있습니다. 구글 플레이에서
-                        &lsquo;나이노트&rsquo;를 찾아 받으시면 됩니다.</p>
-                    </div>
-                </details>
-                <details class="faq-item">
-                    <summary class="faq-q">용돈은 나이노트가 보내 주나요?</summary>
-                    <div class="faq-a">
-                        <p>아닙니다. <b>저희는 돈을 맡아 두지 않습니다.</b> 걸으신 거리를
-                        자녀분께 보여 드릴 뿐이고, 보내실지와 얼마를 보내실지는 자녀분이
-                        정하셔서 쓰시던 송금 앱으로 직접 보내십니다.</p>
-                    </div>
-                </details>
-                <details class="faq-item">
-                    <summary class="faq-q">요금이 얼마인가요?</summary>
-                    <div class="faq-a">
-                        <p>나이노트는 <b>무료</b>입니다. 어르신 앱과 자녀 앱 모두 그렇습니다.</p>
-                    </div>
-                </details>
-                <details class="faq-item">
-                    <summary class="faq-q">의료·치료 서비스인가요?</summary>
-                    <div class="faq-a">
-                        <p>아닙니다. 나이노트는 걷기 활동을 기록하고 그분의 평소와 비교한
-                        방향을 알려 드리는 일상 건강관리 서비스이며, 질병의 진단·치료를
-                        목적으로 하지 않습니다. <b>의학적 판정은 아닙니다.</b> 측정값을
-                        의학적 판단의 근거로 사용하지 마십시오.</p>
-                    </div>
-                </details>
-            </div>
-        </div>
-    </section>
-
-    <!-- ============================================================ -->
-    <!-- ⑩ 회사 소개                                                 -->
-    <!-- ============================================================ -->
-    <section class="section company" id="company">
-        <div class="container">
-            <div class="company-content reveal">
-                <img src="images/logo.png" alt="주식회사 텔로스 TELOS" class="company-logo" width="240" height="52">
-                <p class="company-lead">
-                    텔로스(TELOS)는 &lsquo;궁극의 목적&rsquo;을 뜻합니다.<br>
-                    우리는 노년의 존엄, 그리고 사람을 다시 사회와 잇는 일을
-                    기술의 목적으로 삼습니다.
-                </p>
-                <div class="company-meta">
-                    <div class="meta-item">
-                        <span class="meta-label">상호</span>
-                        <span class="meta-value">주식회사 텔로스</span>
-                    </div>
-                    <div class="meta-item">
-                        <span class="meta-label">대표</span>
-                        <span class="meta-value">강윤혁</span>
-                    </div>
-                    <div class="meta-item">
-                        <span class="meta-label">소재</span>
-                        <span class="meta-value">세종특별자치시</span>
-                    </div>
-                    <div class="meta-item">
-                        <span class="meta-label">분야</span>
-                        <span class="meta-value">부모님 걷기 건강 서비스 &lsquo;나이노트&rsquo;</span>
-                    </div>
-                </div>
-                <p class="company-apps" style="margin-top:24px;font-size:15px;line-height:1.8;">텔로스가 만든 다른 앱:
-                    <a href="/apps/kongdak-haru/" style="font-weight:700;text-decoration:underline;text-underline-offset:3px;">콩닥하루</a> (펫과 작은 할 일, 기분 기록) ·
-                    <a href="/apps/police-fitness/" style="font-weight:700;text-decoration:underline;text-underline-offset:3px;">순환체력 코치</a> (경찰 순환식 체력검사 대비 훈련)
-                </p>
-            </div>
-        </div>
-    </section>
-
-    <!-- ============================================================ -->
-    <!-- ⑪ CTA: 문의·대기자 등록 (기존 이메일 모달로 연결)           -->
-    <!-- ============================================================ -->
-    <section class="section cta" id="contact">
-        <div class="cta-bg" style="background-image: url('images/closing.jpg');"></div>
-        <div class="cta-overlay"></div>
-
-        <div class="container">
-            <div class="cta-content">
-                <span class="section-label section-label-light">GET STARTED</span>
-                <h2 class="cta-title">부모님의 오늘을,<br>오늘 알 수 있게</h2>
-                <p class="cta-desc">
-구글 플레이에서 &lsquo;나이노트&rsquo;를 받으실 수 있습니다.
-                    기관 도입 문의도 받고 있습니다.
-                </p>
-                <div class="hero-actions hero-actions-center">
-                    <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.naoncare&amp;referrer=utm_source%3Dtelos_home%26utm_medium%3Dweb%26utm_campaign%3Dhome_elder_bottom" target="_blank" rel="noopener noreferrer">
-                        어르신 앱 받기
-                        <svg class="btn-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-                    </a>
-                    <a class="btn btn-ghost" href="https://play.google.com/store/apps/details?id=com.naoncare.guardian&amp;referrer=utm_source%3Dtelos_home%26utm_medium%3Dweb%26utm_campaign%3Dhome_guardian_bottom" target="_blank" rel="noopener noreferrer">
-                        자녀 앱 받기
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ============================================================ -->
-    <!-- ⑫ FOOTER: 사업자정보 · 법적 링크 · 특허/상표 고지            -->
-    <!-- ============================================================ -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-inner">
-                <div class="footer-main">
-                    <div class="footer-brand">
-                        <img src="images/logo_white.png" alt="주식회사 텔로스 TELOS" class="footer-logo-img" width="170" height="37">
-                        <p class="footer-company">주식회사 텔로스 / TELOS Co., Ltd.</p>
-                        <p class="footer-bizinfo">
-                            대표 강윤혁 · 사업자등록번호 555-81-03578<br>
-                            세종특별자치시 마음안1로 139<br>
-                            전화 0507-1393-5864 · 전자우편 contact@telos.it.kr<br>
-                            위치기반서비스사업 신고번호 : 제1557호 (2026-09-14, 방송미디어통신위원회)<br>
-                            위치정보관리책임자 : 강윤혁 (contact@telos.it.kr)
-                        </p>
-                    </div>
-
-                    <div class="footer-links-wrap">
-                        <nav class="footer-links" aria-label="법적 고지">
-                            <a href="privacy.html">개인정보처리방침</a>
-                            <span class="footer-contact-divider">·</span>
-                            <a href="terms.html">이용약관</a>
-                            <span class="footer-contact-divider">·</span>
-                            <a href="location-terms.html">위치기반서비스 이용약관</a>
-                            <span class="footer-contact-divider">·</span>
-                            <a href="notice.html">공고</a>
-                            <span class="footer-contact-divider">·</span>
-                            <a href="/apps/kongdak-haru/">콩닥하루 앱</a>
-                            <span class="footer-contact-divider">·</span>
-                            <a href="/apps/police-fitness/">순환체력 코치 앱</a>
-                            <span class="footer-contact-divider">·</span>
-                            <button type="button" class="footer-linkbtn js-contact-open" data-contact-topic="general">문의하기</button>
-                        </nav>
-                        <p class="footer-ip">
-특허 출원(10-2025-0185553) ·
-                            상표 &lsquo;텔로스 TELOS&rsquo; 출원(40-2026-0084603)
-                        </p>
-                    </div>
-                </div>
-
-                <div class="footer-bottom">
-                    <p class="footer-copyright">
-                        &copy; 2026 TELOS Co., Ltd. All rights reserved.
-                    </p>
-                </div>
-            </div>
-        </div>
-    </footer>
-
-    <!-- ============================================================ -->
-    <!-- 문의 모달 (기존 자산 재사용) — 수신경로: contact@telos.it.kr  -->
-    <!-- data-contact-topic 값에 따라 안내 문구가 바뀜 (main.js 제어)  -->
-    <!-- ============================================================ -->
-    <div class="telos-modal" id="contactModal" role="dialog" aria-modal="true"
-         aria-labelledby="contactModalTitle" aria-hidden="true">
-        <div class="telos-modal-card">
-            <button type="button" class="telos-modal-close" id="contactModalClose" aria-label="모달 닫기">&times;</button>
-
-            <h3 class="telos-modal-title" id="contactModalTitle">문의하기</h3>
-            <p class="telos-modal-desc" id="contactModalDesc">
-                아래 이메일 주소로 문의해 주세요.
-            </p>
-
-            <div class="telos-modal-email-row">
-                <span class="telos-modal-email-text" id="contactModalEmail">contact@telos.it.kr</span>
-                <button type="button" class="telos-modal-copy-btn" id="contactModalCopyBtn">복사</button>
-            </div>
-
-            <p class="telos-modal-hint">평일 영업시간 내 답변 드립니다.</p>
-        </div>
+<main>
+<!-- ① 첫 화면: 텔로스 회사 메인 · 사업마다 박스 하나(색은 그 사업의 색) · 대표 바로잡음 2026-12-01 15:33 -->
+<section class="deck" id="hero" aria-labelledby="heroTitle">
+  <div class="tile t-intro" style="--i:0">
+    <h1 id="heroTitle">텔로스가 <span class="nb">하는 일</span></h1>
+    <p class="intro-lead">주식회사 텔로스는 앱과 게임을 만들고, 앱 · 웹 · 업무 자동화를 맡아 만듭니다. 강윤혁 대표의 개인사업 <span class="nb">「나온」은</span> 주식 앱과 강의 서비스 크레스트를 운영합니다.</p>
+    <ul class="jump" aria-label="사업 바로가기">
+      <li><a href="/nainote/" style="--c:var(--c-nainote)">나이노트</a></li>
+      <li><a href="#if" style="--c:var(--c-if-mark)">IF 게임</a></li>
+      <li><a href="/apps/kongdak-haru/" style="--c:var(--c-kongdak)">콩닥하루</a></li>
+      <li><a href="/apps/police-fitness/" style="--c:var(--c-police)">순환체력 코치</a></li>
+      <li><a href="/lab/gamnamu/" style="--c:var(--c-gam)">백 살 감나무</a></li>
+      <li><a href="#stock" style="--c:var(--c-crest-mark)">크레스트</a></li>
+      <li><a href="#lectures" style="--c:var(--c-lecture)">주식 강의</a></li>
+      <li><a href="#work" style="--c:var(--c-work)">일 맡기기</a></li>
+    </ul>
+    <div class="intro-acts">
+      <a class="btn btn-light" href="#contact">문의하기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      <a class="tlink" href="#company">회사 소개</a>
     </div>
+  </div>
 
-    <!-- 메인 JavaScript (네비 · 스크롤 · FAQ · 모달 · 리빌 통합) -->
-    <script src="js/main.js" defer></script>
-<script src="js/click-count.js" defer></script>
+  <article class="tile t-nai" aria-labelledby="tNai" style="--i:1">
+    <img class="t-bg" src="/images/home/nainote-walk-1600.webp" srcset="/images/home/nainote-walk-900.webp 900w, /images/home/nainote-walk-1600.webp 1600w" sizes="(max-width: 1100px) 100vw, 60vw" alt="나이노트 대표 그림 · 봄 공원 길을 걷는 어르신" width="1600" height="1067" fetchpriority="high">
+    <div class="t-body">
+      <h2 id="tNai">나이노트</h2>
+      <p class="t-what">부모님 걷기 앱 · 안드로이드</p>
+      <p>부모님 걷기를 매일 재어 그분의 평소와 비교하고, 달라지면 자녀에게 알려 드립니다. <b>무료입니다.</b></p>
+      <div class="t-acts">
+        <a class="btn btn-light" href="https://play.google.com/store/apps/details?id=com.naoncare&amp;referrer=utm_source%3Dtelos_home%26utm_medium%3Dweb%26utm_campaign%3Dhome_elder_top" target="_blank" rel="noopener noreferrer">어르신 앱 받기</a>
+        <a class="btn btn-ghost" href="https://play.google.com/store/apps/details?id=com.naoncare.guardian&amp;referrer=utm_source%3Dtelos_home%26utm_medium%3Dweb%26utm_campaign%3Dhome_guardian_top" target="_blank" rel="noopener noreferrer">자녀 앱 받기</a>
+      </div>
+      <p class="t-links"><a href="/nainote/">나이노트 자세히</a><a href="https://app.telos.it.kr/" target="_blank" rel="noopener">아이폰 자녀 웹판</a></p>
+    </div>
+  </article>
+
+  <a class="tile t-if" href="#if" style="--i:2">
+    <img class="t-bg" src="/en/if/img/boulevard-1914-evening-1200.webp" srcset="/en/if/img/boulevard-1914-evening-800.webp 800w, /en/if/img/boulevard-1914-evening-1200.webp 1200w" sizes="(max-width: 1100px) 100vw, 58vw" alt="게임 IF 장면 그림 · 1914년 저녁, 가로등이 켜진 큰길" width="1200" height="675">
+    <div class="t-plate"><h2>IF (가제)</h2><span>대체역사 인생 게임 · 개발 중</span></div>
+  </a>
+
+  <a class="tile t-crest" href="#stock" style="--i:3">
+    <h2>크레스트</h2>
+    <p class="t-what">주식 앱 「매도의 기술」 · 주식 · 코인 매도 신호 점검</p>
+    <span class="signal" aria-hidden="true"><i>안전</i><i>주의</i><i>경고</i><i>위험</i></span>
+    <p class="t-op">운영 · 나온(대표 개인사업)</p>
+  </a>
+
+  <a class="tile t-lecture" href="#lectures" style="--i:4">
+    <h2>주식 강의</h2>
+    <p class="t-what">크레스트 동영상 강의 · 유튜브 「알렉스강」</p>
+    <svg class="play" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="none" stroke="currentColor" stroke-width="3"/><path d="M26 20 L46 32 L26 44 Z" fill="currentColor"/></svg>
+  </a>
+
+  <a class="tile t-app c-kongdak" href="/apps/kongdak-haru/" style="--i:5">
+    <img class="t-bg" src="/apps/kongdak-haru/hero.webp" alt="콩닥하루 대표 그림" width="1024" height="500" loading="lazy">
+    <div class="t-plate"><h2>콩닥하루</h2><span>작은 할 일과 기분 기록</span></div>
+  </a>
+  <a class="tile t-app c-police" href="/apps/police-fitness/" style="--i:6">
+    <img class="t-bg" src="/images/home/police-train-1600.webp" srcset="/images/home/police-train-900.webp 900w, /images/home/police-train-1600.webp 1600w" sizes="(max-width: 1100px) 100vw, 58vw" alt="순환체력 코치 대표 그림 · 실내 훈련장에서 허들을 넘는 수험생" width="1600" height="1067" loading="lazy">
+    <div class="t-plate"><h2>순환체력 코치</h2><span>경찰 체력검사 훈련 앱</span></div>
+  </a>
+  <a class="tile t-app c-gam" href="/lab/gamnamu/" style="--i:7">
+    <img class="t-bg" src="/images/home/gamnamu.webp" alt="백 살 감나무 화면 · 감이 열린 나무 그림" width="720" height="378" loading="lazy">
+    <div class="t-plate"><h2>백 살 감나무</h2><span>부모님 뵐 횟수 헤아리기</span></div>
+  </a>
+
+  <a class="tile t-work" href="#work" style="--i:8">
+    <div><h2>일 맡기기</h2>
+    <p class="t-what">맡겨 주시면 직접 만듭니다</p></div>
+    <ul class="t-list"><li>앱 · 웹 개발</li><li>업무 자동화</li><li>엑셀 매크로(VBA)</li><li>강의 문의</li></ul>
+  </a>
+</section>
+
+<!-- ③ 나이노트(대표 제품) · 옛 닻 #solution · #audience 유지 -->
+<section class="sec" id="solution" aria-labelledby="naiTitle">
+  <div class="sec-head" data-r>
+    <h2 id="naiTitle">나이노트, 부모님 걷기를 자녀에게</h2>
+    <p>주식회사 텔로스의 대표 제품입니다.</p>
+  </div>
+  <p class="nai-lead" data-r>나이노트는 부모님의 걷기를 매일 재어 그분의 평소와 비교하고, 달라지면 자녀에게 알려 드립니다. 부모님은 폰만 지니고 다니시면 됩니다.</p>
+  <div class="nai-grid">
+    <figure class="nai-photo" data-r>
+      <img src="/images/home/nainote-bench.webp" alt="바닷가 벤치에 나란히 앉아 쉬시는 어르신 두 분의 뒷모습" width="720" height="480" loading="lazy">
+      <figcaption class="nai-note"><b>부모님은 누르실 것이 없습니다</b>앱을 켜지 않아도 걸음이 저절로 쌓이고, 밖에서 걸으시면 산책인 것을 앱이 스스로 알아봅니다.</figcaption>
+    </figure>
+    <div class="nai-screen" data-r style="--i:1">
+      <p>자녀 앱 실제 화면 · 맨 위에 부모님 걷기 건강</p>
+      <img src="/images/home/nainote-walk-health.webp" alt="자녀 앱의 부모님 걷기 건강 게이지 화면 · 바늘이 유지를 가리킨다" width="600" height="1020" loading="lazy">
+    </div>
+    <dl class="nai-facts" data-r>
+      <div><dt>값</dt><dd>무료입니다</dd></div>
+      <div><dt>부모님 폰</dt><dd>안드로이드 앱</dd></div>
+      <div><dt>자녀</dt><dd>안드로이드 앱 또는 아이폰 웹판</dd></div>
+      <div><dt>비교 기준</dt><dd>그분의 평소</dd></div>
+    </dl>
+    <div class="nai-acts" data-r style="--i:1">
+      <a class="btn btn-nai" href="https://play.google.com/store/apps/details?id=com.naoncare&amp;referrer=utm_source%3Dtelos_home%26utm_medium%3Dweb%26utm_campaign%3Dhome_elder_mid" target="_blank" rel="noopener noreferrer">어르신 앱 받기</a>
+      <a class="btn btn-plain" href="https://play.google.com/store/apps/details?id=com.naoncare.guardian&amp;referrer=utm_source%3Dtelos_home%26utm_medium%3Dweb%26utm_campaign%3Dhome_guardian_mid" target="_blank" rel="noopener noreferrer">자녀 앱 받기</a>
+    </div>
+    <div class="nai-more">
+      <a href="/nainote/" data-r><b>나이노트 자세히 보기</b><span>걷기 건강을 보는 다섯 가지, 개인정보, 자주 묻는 질문</span></a>
+      <a href="/install-parents/?utm_source=telos_home&amp;utm_medium=web&amp;utm_campaign=home_install_mid" data-r style="--i:1"><b>부모님 폰에 깔아 드리는 법</b><span>한 장으로 정리한 설치 안내</span></a>
+      <a href="/blog/" data-r style="--i:2"><b>걷기 이야기</b><span>부모님 걷기와 건강에 관한 글 모음</span></a>
+    </div>
+    <div class="nai-org" id="audience" data-r>
+      <h3>지자체 · 보건소 · 복지관에서 쓰실 때</h3>
+      <p>기관 전용 콘솔에서 지역 어르신의 걷기 현황과 요약 보고서를 봅니다. 전용 기기 없이 이용자 단위로 도입하며, 나라장터 입찰참가자격 등록을 마쳤습니다.</p>
+      <a class="btn btn-nai" href="#contact">도입 문의</a>
+    </div>
+  </div>
+</section>
+
+<!-- ④ 그 밖의 앱과 웹: 한 줄에 한 앱 -->
+<section class="sec" id="apps" aria-labelledby="appsTitle">
+  <div class="apps">
+    <div class="apps-rail" data-r>
+      <h2 id="appsTitle">그 밖의 앱과 웹</h2>
+      <p>구글 플레이에 낸 앱과 누구나 여는 웹 도구입니다.</p>
+    </div>
+    <div class="strips">
+      <a class="strip c-kongdak" href="/apps/kongdak-haru/" data-r>
+        <div class="strip-imgs">
+          <span class="strip-text">작은 할 일을 하나씩 하면 펫이 힘을 얻어 여행을 다녀옵니다.</span>
+          <img src="/apps/kongdak-haru/hero.webp" alt="콩닥하루 대표 그림" width="1024" height="500" loading="lazy">
+          <img src="/apps/kongdak-haru/shot1.webp" alt="콩닥하루 앱 화면 1" width="360" height="640" loading="lazy">
+          <img src="/apps/kongdak-haru/shot2.webp" alt="콩닥하루 앱 화면 2" width="360" height="640" loading="lazy">
+          <img src="/apps/kongdak-haru/shot3.webp" alt="콩닥하루 앱 화면 3" width="360" height="640" loading="lazy">
+        </div>
+        <div class="strip-cap"><b>콩닥하루</b><span>펫과 작은 할 일, 기분 기록 · 안드로이드</span><em>2026-11-25 출시</em></div>
+      </a>
+      <a class="strip c-police" href="/apps/police-fitness/" data-r>
+        <div class="strip-imgs">
+          <span class="strip-text">시험일과 지금 수준을 고르면 주차별 훈련 계획을 짜 드립니다.</span>
+          <img src="/images/home/police-train-900.webp" alt="순환체력 코치 대표 그림 · 실내 훈련장에서 허들을 넘는 수험생" width="900" height="600" loading="lazy">
+          <img src="/apps/police-fitness/shot1.webp" alt="순환체력 코치 앱 화면 1" width="360" height="640" loading="lazy">
+          <img src="/apps/police-fitness/shot2.webp" alt="순환체력 코치 앱 화면 2" width="360" height="640" loading="lazy">
+          <img src="/apps/police-fitness/shot3.webp" alt="순환체력 코치 앱 화면 3" width="360" height="640" loading="lazy">
+        </div>
+        <div class="strip-cap"><b>순환체력 코치</b><span>경찰 순환식 체력검사 대비 훈련 · 안드로이드</span><em>2026-11-26 출시</em></div>
+      </a>
+      <a class="strip c-gam" href="/lab/gamnamu/" data-r>
+        <div class="strip-imgs">
+          <span class="strip-text">부모님을 앞으로 몇 번 더 뵐 수 있는지 감나무로 헤아려 드립니다.</span>
+          <img src="/images/home/gamnamu.webp" alt="백 살 감나무 화면" width="720" height="378" loading="lazy">
+        </div>
+        <div class="strip-cap"><b>백 살 감나무</b><span>부모님 연세와 뵙는 횟수로 헤아리기 · 웹</span><em>공개</em></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ⑤ 게임 IF(가제) · 개발 중 · 영어 소개로 이어짐 -->
+<section class="ifsec" id="if" aria-labelledby="ifTitle">
+  <div class="if-grid">
+    <figure class="if-pic shutter">
+      <img src="/en/if/img/boulevard-1914-evening-1600.webp" srcset="/en/if/img/boulevard-1914-evening-800.webp 800w, /en/if/img/boulevard-1914-evening-1600.webp 1600w" sizes="(max-width: 1100px) 100vw, 66vw" alt="게임 IF 장면 그림 · 1914년 저녁, 가로등이 켜진 큰길" width="1600" height="900" loading="lazy">
+    </figure>
+    <div class="if-copy" data-r>
+      <h2 id="ifTitle">IF<small>대체역사 인생 게임 · 가제</small></h2>
+      <p>당신은 미래를 기억합니다. 한 사람으로 20세기를 살며, 다가올 일을 아는 것을 써서 나라의 흐름을 바꿔 봅니다.</p>
+      <ul class="if-facts">
+        <li>개발 중입니다. 기능은 바뀔 수 있습니다.</li>
+        <li>영어판을 먼저 계획하고 있습니다.</li>
+        <li>가격 · 출시일 · 플랫폼은 알린 바 없습니다.</li>
+        <li>성인 플레이어용입니다. 일부 장면은 전쟁 · 범죄 · 친밀한 관계를 다룹니다.</li>
+      </ul>
+      <a class="btn" href="/en/if/" hreflang="en">영어 소개 보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+    </div>
+    <div class="if-row">
+      <figure data-r><img src="/en/if/img/bank-queue-1914-800.webp" alt="게임 IF 장면 그림 · 1914년 은행 앞에 선 줄" width="800" height="450" loading="lazy"><figcaption><b>돈</b>1914년 은행 앞</figcaption></figure>
+      <figure data-r style="--i:1"><img src="/en/if/img/railway-station-1914-800.webp" alt="게임 IF 장면 그림 · 1914년 기차역" width="800" height="450" loading="lazy"><figcaption><b>전쟁</b>1914년 기차역</figcaption></figure>
+      <figure data-r style="--i:2"><img src="/en/if/img/committee-room-1914-800.webp" alt="게임 IF 장면 그림 · 1914년 위원회 방" width="800" height="450" loading="lazy"><figcaption><b>정치</b>위원회 방</figcaption></figure>
+      <figure data-r style="--i:3"><img src="/en/if/img/newsroom-night-800.webp" alt="게임 IF 장면 그림 · 밤의 신문사 편집국" width="800" height="450" loading="lazy"><figcaption><b>신문</b>밤의 편집국</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ⑥ 주식 앱과 강의 · 크레스트 = 대표 개인사업 「나온」 운영(F-042) · 앱 · 강의는 sellsignal.kr 공개 쪽(2026-12-01 열람)
+     · 고지 문구는 붙이지 않음(크레스트 수첩 L-266 · L-335 · L-427) · 수익 · 종목 권유 말 없음 · 옛 닻 #crest 유지 -->
+<section class="stock" id="stock" aria-labelledby="stockTitle">
+  <span class="anchor" id="crest"></span>
+  <div class="stock-head" data-r>
+    <h2 id="stockTitle">주식 앱과 강의, 크레스트</h2>
+    <p>크레스트는 강윤혁 대표의 개인사업 「나온」이 운영합니다. 국내는 sellsignal.kr, 해외는 sellsignal.net 입니다.</p>
+  </div>
+  <div class="stock-grid">
+    <article class="s-app" data-r aria-labelledby="sApp">
+      <h3 id="sApp">매도의 기술 - CREST</h3>
+      <p>보유 종목과 매수가를 등록하고 매도 방법을 고르면, 그 방법의 조건이 감지되었는지를 안전 · 주의 · 경고 · 위험 상태로 보여 주는 주식 · 코인 매도 신호 점검 도구입니다.</p>
+      <ol class="meter" aria-label="크레스트가 보여 주는 네 상태"><li>안전</li><li>주의</li><li>경고</li><li>위험</li></ol>
+      <div class="s-acts">
+        <a class="btn btn-crest" href="https://play.google.com/store/apps/details?id=kr.sellsignal.crest&amp;referrer=utm_source%3Dtelos_home%26utm_medium%3Dweb%26utm_campaign%3Dhome_crest" target="_blank" rel="noopener noreferrer">구글 플레이에서 받기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        <a class="tlink" href="https://www.sellsignal.kr/" target="_blank" rel="noopener">웹에서 열기</a>
+      </div>
+      <p class="s-note">아이폰은 사파리에서 sellsignal.kr 을 열고 「홈 화면에 추가」로 씁니다.</p>
+    </article>
+    <article class="s-lec" id="lectures" data-r style="--i:1" aria-labelledby="sLec">
+      <svg class="play" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="none" stroke="currentColor" stroke-width="3"/><path d="M26 20 L46 32 L26 44 Z" fill="currentColor"/></svg>
+      <h3 id="sLec">주식 강의</h3>
+      <p>크레스트 프리미엄에 동영상 강의가 들어 있습니다. 무료 오프닝 강의를 먼저 볼 수 있습니다.</p>
+      <a class="btn btn-light" href="https://www.sellsignal.kr/?tab=lectures" target="_blank" rel="noopener">무료 강의 먼저 보기</a>
+    </article>
+    <article class="s-alex" data-r style="--i:2" aria-labelledby="sAlex">
+      <h3 id="sAlex">알렉스강</h3>
+      <p>강윤혁 대표는 주식 책 6권의 저자(필명 알렉스강)입니다.</p>
+      <p>유튜브 「알렉스강」과 네이버 카페 「알렉스강의 주식이야기」를 운영합니다.</p>
+      <p>이마트 문화센터 세종점에서 경제 · 주식 강의를 했습니다(2024.07 ~ 2025.03).</p>
+      <a class="tlink" href="https://www.youtube.com/@%EC%95%8C%EB%A0%89%EC%8A%A4%EA%B0%9579" target="_blank" rel="noopener">유튜브 「알렉스강」 보기</a>
+    </article>
+  </div>
+  <p class="stock-more" data-r>더 많은 이야기는 크레스트에 있습니다. <a class="tlink" href="https://www.sellsignal.kr/" target="_blank" rel="noopener">sellsignal.kr</a> · <a class="tlink" href="https://www.sellsignal.net/" target="_blank" rel="noopener" hreflang="en">sellsignal.net (English)</a></p>
+</section>
+
+<!-- ⑦ 일 맡기기 · 강의 · 사실 = F-033 · F-054 · F-055 · F-056 · F-013 · 이름 · 연락처 받는 칸 없음 -->
+<section class="sec" id="work" aria-labelledby="workTitle">
+  <div class="sec-head" data-r>
+    <h2 id="workTitle">일을 맡겨 주세요</h2>
+    <p>텔로스가 직접 만들어 운영하는 것이 실력의 증거입니다. 세금계산서 발행이 가능한 법인사업자입니다.</p>
+  </div>
+  <div class="work">
+    <article class="w-card w-dev" data-r>
+      <h3>앱 · 웹 개발</h3>
+      <p class="w-big">40여 개</p>
+      <p>나이노트 안드로이드 앱 2개와 서버 함수 40여 개, 회사 관리자 화면, 지자체 · 기관용 화면, 이 홈페이지를 직접 만들어 운영합니다.</p>
+    </article>
+    <article class="w-card w-auto" data-r style="--i:1">
+      <h3>업무 자동화</h3>
+      <p>외주 장터 · 공고 글을 모아 새 것만 표로 남기고, 받은 메일의 청구서로 영수증 PDF 를 내려받아 달 폴더에 정리하고, 블로그 글을 만들어 검색엔진에 색인을 요청하는 자동화를 직접 만들어 돌립니다.</p>
+    </article>
+    <article class="w-card w-xls" data-r style="--i:2">
+      <h3>엑셀 매크로(VBA)</h3>
+      <p>업무 엑셀의 반복 일을 엑셀 매크로(VBA)로 만들어 드립니다. 규칙표 한 장을 받아 매크로를 만들고, 손님 파일 사본으로 시험한 뒤 사용 안내를 드립니다.</p>
+    </article>
+    <article class="w-card w-edu" data-r style="--i:3">
+      <h3>강의 · 교육</h3>
+      <p>강윤혁 대표는 육군사관학교에서 기계공학을 가르쳤습니다(2015.01 ~ 2016.02).</p>
+      <p>업무 자동화 · AI 활용 강의 문의를 받습니다.</p>
+    </article>
+    <div class="w-ask" data-r style="--i:4">
+      <p>하실 일을 메일로 보내 주시면 범위와 일정을 정리해 답장 드립니다.</p>
+      <a class="btn" href="mailto:contact@telos.it.kr?subject=%EC%9D%BC%20%EB%A7%A1%EA%B8%B0%EA%B8%B0%20%EB%AC%B8%EC%9D%98">일 맡기기 메일 쓰기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ⑧ 회사 소개 · 옛 닻 #company 유지 -->
+<section class="sec" id="company" aria-labelledby="coTitle">
+  <div class="sec-head" data-r>
+    <h2 id="coTitle">회사 소개</h2>
+    <p>주식회사 텔로스 · TELOS Co., Ltd.</p>
+  </div>
+  <div class="co">
+    <div class="co-say" data-r>
+      <p>텔로스(TELOS)는 「궁극의 목적」을 뜻합니다. 기술이 사람의 시간 옆에 의미 있게 자리하도록, 앱과 게임을 만듭니다.</p>
+      <img src="/images/logo_white.png" alt="주식회사 텔로스 TELOS" width="213" height="46" loading="lazy">
+    </div>
+    <dl class="co-facts" data-r style="--i:1">
+      <div><dt>상호</dt><dd>주식회사 텔로스</dd></div>
+      <div><dt>대표</dt><dd>강윤혁</dd></div>
+      <div><dt>소재</dt><dd>세종특별자치시</dd></div>
+      <div><dt>연락</dt><dd>contact@telos.it.kr</dd></div>
+      <div class="wide"><dt>대표 이력</dt><dd>전 육군사관학교 기계공학 교수 · KAIST 기계공학 석사 · 주식 책 6권의 저자(필명 알렉스강)</dd></div>
+    </dl>
+    <div class="co-trust">
+      <div data-r><b>위치기반서비스사업 신고</b><span>제1557호 · 2026-09-14 · 방송미디어통신위원회</span></div>
+      <div data-r style="--i:1"><b>SW사업자 신고</b><span>B26-339650</span></div>
+      <div data-r style="--i:2"><b>벤처기업 확인 · 소셜벤처 판별</b><span>마쳤습니다</span></div>
+      <div data-r style="--i:3"><b>특허 · 상표 출원</b><span>특허 10-2025-0185553 · 상표 「텔로스 TELOS」 40-2026-0084603</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ⑨ 자주 묻는 질문 · 옛 닻 #faq 유지 -->
+<section class="sec" id="faq" aria-labelledby="faqTitle">
+  <div class="faq">
+    <div class="faq-head" data-r>
+      <h2 id="faqTitle">자주 묻는 질문</h2>
+      <p>더 궁금하신 점은 contact@telos.it.kr 로 보내 주세요.</p>
+    </div>
+    <div class="faq-list">
+      <details class="qa" data-r><summary>나이노트 요금은 얼마인가요?<span class="qa-plus" aria-hidden="true"></span></summary><div class="qa-a"><p>나이노트는 무료입니다. 어르신 앱과 자녀 앱 모두 그렇습니다.</p></div></details>
+      <details class="qa" data-r><summary>나이노트는 아이폰에서도 쓸 수 있나요?<span class="qa-plus" aria-hidden="true"></span></summary><div class="qa-a"><p>부모님 폰에는 안드로이드 앱이 있어야 합니다. 자녀분은 안드로이드 앱을 받으시거나, 아이폰이라면 웹판(<a href="https://app.telos.it.kr/" target="_blank" rel="noopener">app.telos.it.kr</a>)에서 부모님 걷기 기록을 보실 수 있습니다.</p></div></details>
+      <details class="qa" data-r><summary>나이노트는 의료 서비스인가요?<span class="qa-plus" aria-hidden="true"></span></summary><div class="qa-a"><p>아닙니다. 걷기를 기록하고 그분의 평소와 비교한 방향을 알려 드리는 일상 건강관리 서비스입니다. 의학적 판정은 아니며, 측정값을 의학적 판단의 근거로 쓰지 마십시오.</p></div></details>
+      <details class="qa" data-r><summary>게임 IF 는 언제, 어디서 나오나요?<span class="qa-plus" aria-hidden="true"></span></summary><div class="qa-a"><p>개발 중입니다. 영어판을 먼저 계획하고 있으며, 가격 · 출시일 · 플랫폼은 알린 바 없습니다. 지금 파는 것은 없습니다.</p></div></details>
+      <details class="qa" data-r><summary>게임 IF 는 누구를 위한 게임인가요?<span class="qa-plus" aria-hidden="true"></span></summary><div class="qa-a"><p>성인 플레이어용입니다. 일부 장면은 전쟁 · 범죄 · 친밀한 관계를 다룹니다.</p></div></details>
+      <details class="qa" data-r><summary>크레스트는 누가 운영하나요?<span class="qa-plus" aria-hidden="true"></span></summary><div class="qa-a"><p>강윤혁 대표의 개인사업 「나온」이 운영합니다. 더 많은 이야기는 크레스트(<a href="https://www.sellsignal.kr/" target="_blank" rel="noopener">sellsignal.kr</a>)에 있습니다.</p></div></details>
+      <details class="qa" data-r><summary>텔로스에 일을 맡길 수 있나요?<span class="qa-plus" aria-hidden="true"></span></summary><div class="qa-a"><p>네. 앱 · 웹 개발, 업무 자동화, 엑셀 매크로(VBA)를 맡아 만듭니다. 하실 일을 contact@telos.it.kr 로 보내 주세요.</p></div></details>
+      <details class="qa" data-r><summary>기관에서 나이노트를 도입할 수 있나요?<span class="qa-plus" aria-hidden="true"></span></summary><div class="qa-a"><p>네. 지자체 · 보건소 · 복지관은 기관 전용 콘솔에서 지역 어르신의 걷기 현황과 요약 보고서를 봅니다. 나라장터 입찰참가자격 등록을 마쳤습니다. 도입 문의는 contact@telos.it.kr 로 보내 주세요.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ⑩ 문의 · 옛 닻 #contact 유지 · 이름 · 연락처 받는 칸 없음 -->
+<section class="contact" id="contact" aria-labelledby="contactTitle">
+  <div class="marquee" aria-hidden="true">
+    <img src="/images/home/nainote-bench.webp" alt="" width="720" height="480" loading="lazy">
+    <img src="/en/if/img/coffee-house-1914-800.webp" alt="" width="800" height="450" loading="lazy">
+    <img src="/apps/kongdak-haru/hero.webp" alt="" width="1024" height="500" loading="lazy">
+    <img src="/en/if/img/park-bench-1915-800.webp" alt="" width="800" height="450" loading="lazy">
+    <img src="/images/home/gamnamu.webp" alt="" width="720" height="378" loading="lazy">
+    <img src="/images/home/police-train-900.webp" alt="" width="900" height="600" loading="lazy">
+    <img src="/images/home/nainote-friends.webp" alt="" width="720" height="405" loading="lazy">
+    <img src="/en/if/img/boulevard-1914-summer-800.webp" alt="" width="800" height="450" loading="lazy">
+    <img src="/images/home/nainote-bench.webp" alt="" width="720" height="480" loading="lazy">
+    <img src="/en/if/img/coffee-house-1914-800.webp" alt="" width="800" height="450" loading="lazy">
+    <img src="/apps/kongdak-haru/hero.webp" alt="" width="1024" height="500" loading="lazy">
+    <img src="/en/if/img/park-bench-1915-800.webp" alt="" width="800" height="450" loading="lazy">
+    <img src="/images/home/gamnamu.webp" alt="" width="720" height="378" loading="lazy">
+    <img src="/images/home/police-train-900.webp" alt="" width="900" height="600" loading="lazy">
+    <img src="/images/home/nainote-friends.webp" alt="" width="720" height="405" loading="lazy">
+    <img src="/en/if/img/boulevard-1914-summer-800.webp" alt="" width="800" height="450" loading="lazy">
+  </div>
+  <div class="contact-in">
+    <div class="contact-say">
+      <h2 id="contactTitle" data-r>문의하기</h2>
+      <p data-r>앱 · 게임 · 일 맡기기 · 강의 · 기관 도입, 무엇이든 메일이나 전화로 연락 주세요. 평일 영업시간 내 답변 드립니다.</p>
+    </div>
+    <div class="cells">
+      <a class="cell" href="mailto:contact@telos.it.kr" data-r><span>전자우편</span><b>contact@telos.it.kr</b></a>
+      <a class="cell" href="tel:0507-1393-5864" data-r style="--i:1"><span>전화</span><b>0507-1393-5864</b></a>
+      <button class="cell is-inverse" type="button" id="copyMail" data-mail="contact@telos.it.kr" data-r style="--i:2"><span id="copyMailNote">한 번 누르면 복사됩니다</span><b>메일 주소 복사</b></button>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="mark" aria-hidden="true"><span>T</span><span>E</span><span>L</span><span>O</span><span>S</span></div>
+  <div class="foot-grid">
+    <div class="foot-col">
+      <h3>만든 것</h3>
+      <a href="/nainote/">나이노트</a>
+      <a href="/apps/kongdak-haru/">콩닥하루</a>
+      <a href="/apps/police-fitness/">순환체력 코치</a>
+      <a href="/lab/gamnamu/">백 살 감나무</a>
+      <a href="/en/if/" hreflang="en">IF (English)</a>
+    </div>
+    <div class="foot-col">
+      <h3>하는 일</h3>
+      <a href="#work">일 맡기기</a>
+      <a href="#stock">주식 앱 · 강의(크레스트)</a>
+      <a href="https://www.youtube.com/@%EC%95%8C%EB%A0%89%EC%8A%A4%EA%B0%9579" target="_blank" rel="noopener">유튜브 「알렉스강」</a>
+    </div>
+    <div class="foot-col">
+      <h3>읽을거리</h3>
+      <a href="/blog/">걷기 이야기</a>
+      <a href="/install-parents/?utm_source=telos_home&amp;utm_medium=web&amp;utm_campaign=home_install_footer">설치 안내 한 장</a>
+      <a href="/guide/parents-steps/">부모님 폰 설정 순서</a>
+      <a href="/en/" lang="en" hreflang="en">English</a>
+    </div>
+    <div class="foot-col">
+      <h3>약관 · 고지</h3>
+      <a href="/privacy.html">개인정보처리방침</a>
+      <a href="/terms.html">이용약관</a>
+      <a href="/location-terms.html">위치기반서비스 이용약관</a>
+      <a href="/notice.html">공고</a>
+      <a href="/opensource.html">오픈소스 고지</a>
+    </div>
+    <p class="foot-info">
+      <b>주식회사 텔로스 / TELOS Co., Ltd.</b><br>
+      대표 강윤혁 · 사업자등록번호 555-81-03578<br>
+      세종특별자치시 마음안1로 139<br>
+      전화 0507-1393-5864 · 전자우편 contact@telos.it.kr<br>
+      위치기반서비스사업 신고번호 : 제1557호 (2026-09-14, 방송미디어통신위원회)<br>
+      위치정보관리책임자 : 강윤혁 (contact@telos.it.kr)<br>
+      특허 출원(10-2025-0185553) · 상표 「텔로스 TELOS」 출원(40-2026-0084603)
+    </p>
+  </div>
+  <div class="foot-last">
+    <p>&copy; 2026 TELOS Co., Ltd. All rights reserved.</p>
+    <a class="btn btn-light" href="#hero">맨 위로</a>
+  </div>
+</footer>
+
+<script src="/js/home.js?v=20261201c" defer></script>
+<script src="/js/click-count.js" defer></script>
 </body>
 </html>

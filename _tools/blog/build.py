@@ -52,8 +52,8 @@ CATEGORIES = {
 HEALTH_NOTE = ("이 글은 걷기와 건강에 관한 연구와 책을 쉽게 풀어 쓴 건강 정보입니다. "
                "개인의 진료나 처방을 대신하지 않습니다. 운동을 새로 시작하시거나 늘리실 때는 몸 상태에 맞게 의료진과 상의해 주세요.")
 RESERVED = {"page", "category", "images", "_src", "feed.xml"}
-# ★사이트맵에 넣는 회사 페이지★ — 콘솔·인증·기관·연동 페이지는 넣지 않는다(검색에 보일 까닭이 없다).
-STATIC_PAGES = ["/", "/install-parents/", "/guide/parents-steps/", "/lab/gamnamu/", "/privacy.html", "/terms.html", "/location-terms.html", "/notice.html", "/opensource.html",
+# ★사이트맵에 넣는 회사 페이지★ · 2026-12-01 첫 화면 개편: / = 회사 전체 · /nainote/ = 나이노트 상세 · /en/ · /en/if/ = 영어(게임 IF) — 콘솔·인증·기관·연동 페이지는 넣지 않는다(검색에 보일 까닭이 없다).
+STATIC_PAGES = ["/", "/nainote/", "/en/", "/en/if/", "/install-parents/", "/guide/parents-steps/", "/lab/gamnamu/", "/privacy.html", "/terms.html", "/location-terms.html", "/notice.html", "/opensource.html",
                 # 텔로스 다른 앱 소개 쪽 · 처리방침(ND-012 · 2026-11-26 · 구글에서 앱 이름으로 찾으면 나오게) · /lab/maumpet/ 은 noindex 라 넣지 않음
                 "/apps/kongdak-haru/", "/apps/police-fitness/", "/privacy/maumpet/", "/privacy/policefit/"]
 # 분류 목록 쪽 맨 위에 붙는 안내(ND-012) · 분류 이름 → html
@@ -155,15 +155,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 <header class="header scrolled" id="header">
     <div class="header-inner">
-        <a href="/" class="logo" aria-label="나이노트 홈">
+        <a href="/" class="logo" aria-label="텔로스 홈">
             <img src="/images/logo.png" alt="주식회사 텔로스 TELOS" class="logo-img" width="213" height="46">
         </a>
         <nav class="nav" id="nav" aria-label="주요 메뉴">
             <ul class="nav-list">
-                <li><a href="/#solution">서비스 소개</a></li>
+                <li><a href="/nainote/">나이노트</a></li>
                 <li><a href="/blog/" aria-current="page">걷기 이야기</a></li>
-                <li><a href="/#audience">대상·도입 안내</a></li>
-                <li><a href="/#faq">FAQ</a></li>
+                <li><a href="/nainote/#audience">대상·도입 안내</a></li>
+                <li><a href="/nainote/#faq">FAQ</a></li>
                 <li><a href="/#company">회사 소개</a></li>
             </ul>
         </nav>
@@ -454,7 +454,7 @@ def build_llms(posts: list[dict]) -> None:
 
     빌드마다 글 목록까지 새로 쓴다(손으로 고치지 말 것)."""
     lines = [
-        "# 주식회사 텔로스 · 나이노트 · 걷기 건강 이야기",
+        "# 주식회사 텔로스 · 나이노트 · 앱과 게임 · 걷기 건강 이야기",
         "",
         f"> {SITE_DESC} 블로그 「{BLOG_NAME}」는 어르신 건강과 걷기에 관한 연구를 자녀와 어르신이 읽기 쉽게 풀어 쓴 글입니다.",
         "",
@@ -463,10 +463,15 @@ def build_llms(posts: list[dict]) -> None:
         "- 글마다 「자주 묻는 질문」과 「오늘 해 볼 작은 걸음」이 있으면 그 부분이 글의 요점입니다.",
         "",
         "## 회사와 앱",
-        f"- [나이노트 소개]({SITE}/): {SITE_DESC}",
+        f"- [주식회사 텔로스]({SITE}/): 텔로스가 만든 앱 · 웹 도구와 개발 중인 게임 IF(가제)를 한 쪽에 모은 회사 첫 화면.",
+        f"- [나이노트 소개]({SITE}/nainote/): {SITE_DESC} 나이노트는 무료입니다. 의학적 판정은 아닙니다.",
         f"- [나이노트 설치 안내]({SITE}/install-parents/): 어르신 만보기 앱 나이노트. 부모님 폰은 안드로이드 앱, 자녀는 안드로이드 앱 또는 아이폰 웹판(https://app.telos.it.kr/)으로 씁니다. 나이노트는 무료입니다.",
         f"- [콩닥하루]({SITE}/apps/kongdak-haru/): 물 한 잔, 창문 열기 같은 작은 할 일을 하면 펫이 힘을 얻어 여행을 다녀오는 안드로이드 앱. 기분 기록과 마음 일기도 함께합니다.",
         f"- [순환체력 코치]({SITE}/apps/police-fitness/): 경찰 순환식 체력검사를 혼자 준비하는 분을 위한 안드로이드 훈련 앱. 주차별 계획, 구간 타이머, 내 기록으로 약한 종목 짚기.",
+        f"- [백 살 감나무]({SITE}/lab/gamnamu/): 부모님 연세와 1년에 뵙는 횟수를 넣으면 100세까지 앞으로 몇 번 더 뵐 수 있는지 감나무로 헤아려 드리는 웹 도구.",
+        f"- [IF (working title) · 영어 소개]({SITE}/en/if/): 주식회사 텔로스가 개발 중인 대체역사 인생 게임(가제 · 성인 플레이어용). 영어판을 먼저 계획하며 가격 · 출시일 · 플랫폼은 알린 바 없습니다.",
+        f"- [TELOS Co., Ltd. (English)]({SITE}/en/): 영어 회사 소개.",
+        "- 크레스트(sellsignal.kr · sellsignal.net)는 강윤혁 대표의 개인사업 「나온」이 운영하는 주식 매도 신호 구독 서비스이며, 주식회사 텔로스의 서비스가 아닙니다.",
         f"- [공지사항]({SITE}/notice.html)",
         f"- [개인정보처리방침]({SITE}/privacy.html)",
         f"- [이용약관]({SITE}/terms.html)",
