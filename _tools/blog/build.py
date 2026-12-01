@@ -206,6 +206,7 @@ FOOTER = """<footer class="footer">
     </div>
 </footer>
 <script src="/js/main.js" defer></script>
+<script src="/js/click-count.js" defer></script>
 </body>
 </html>"""
 
