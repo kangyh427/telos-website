@@ -384,6 +384,38 @@ a.tile:hover .t-bg { transform: scale(1.04); }
 /* 신고 · 출원 다섯 칸(L-958 · 2026-12-01): 넓은 화면에서 한 줄 다섯 칸 · 1100 이하는 원래 두 칸 · 한 칸 */
 @media (min-width: 1101px) { .t-en .co-trust { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
 
+/* ---------- 묶음 쪽(앱 · 게임 · 투자 · 외주 · 회사 소개 · 문의하기) · 2026-12-01 메뉴 개편(L-968 · L-969) ----------
+   첫 화면은 박스 판까지만 · 상단바를 누르면 그 묶음의 쪽으로 감 · 쪽 머리(ptitle)는 이어지는 판의 바탕색을 그대로 씀 */
+.bar-nav a[aria-current="page"] { background: var(--accent-light); color: var(--accent-deep); }
+.bar-cta[aria-current="page"] { background: var(--accent-press); }
+.bar-nav .nav-cta { display: none; }
+.ptitle { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); align-items: end; gap: 18px var(--gap);
+  padding: clamp(36px, 5vw, 80px) calc(var(--edge) + 12px) clamp(28px, 3.2vw, 48px); }
+.crumb { grid-column: 1 / -1; font-size: 15px; font-weight: 600; color: var(--muted); }
+.crumb ol { display: flex; flex-wrap: wrap; gap: 4px 10px; }
+.crumb li + li::before { content: "/"; margin-right: 10px; opacity: .55; }
+.crumb a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.crumb a:hover { color: var(--accent); }
+.ptitle h1 { grid-column: 1 / span 6; font-size: clamp(52px, 7vw, 112px); line-height: .98; letter-spacing: -0.05em; font-weight: 800; }
+.ptitle-lead { grid-column: 7 / span 6; justify-self: end; font-size: var(--t-s); line-height: 1.6; }
+.t-home .ptitle-lead { max-width: 30em; }
+.ptitle-jump { grid-column: 7 / span 6; }
+.ptitle-jump a { background: var(--tile); color: var(--ink); }
+.ptitle-jump a:hover { background: var(--accent-light); }
+/* 어두운 판으로 이어지는 쪽: 머리도 그 판 색(판 · 머리 사이 틈 없음) */
+.ptitle.is-if, .ptitle.is-crest, .ptitle.is-work { color: #fff; }
+.ptitle.is-if { background: var(--if-ground); }
+.ptitle.is-crest { background: var(--c-crest); }
+.ptitle.is-work { background: var(--c-work); }
+.ptitle.is-if .crumb { color: var(--if-muted); }
+.ptitle.is-crest .crumb, .ptitle.is-work .crumb { color: #d4d6e8; }
+.ptitle.is-if .crumb a:hover, .ptitle.is-crest .crumb a:hover, .ptitle.is-work .crumb a:hover { color: #fff; }
+.ptitle + .sec { padding-top: 8px; }
+.ptitle + .ifsec, .ptitle + .stock { margin-top: 0; padding-top: 16px; }
+.ptitle + .contact { margin-top: 0; padding-top: 8px; }
+.t-page .sec:last-child { padding-bottom: var(--section); }
+.t-page .contact .contact-in { margin-top: 56px; }
+
 /* ---------- 움직임(글은 늘 보이고, 자바스크립트가 있을 때만 들어옴) ---------- */
 .js [data-r] { opacity: 0; transform: translateY(24px); transition: opacity .7s var(--ease), transform .7s var(--ease); transition-delay: calc(var(--i, 0) * 75ms); }
 .js .is-in [data-r], .js [data-r].is-in { opacity: 1; transform: none; }
@@ -437,6 +469,10 @@ a.tile:hover .t-bg { transform: scale(1.04); }
   .bar-nav.is-open { display: block; }
   .bar-nav ul { flex-direction: column; gap: 0; }
   .bar-nav a { padding: 14px 12px; font-size: 18px; }
+  .bar-nav .nav-cta { display: block; margin-top: 8px; }
+  .bar-nav .nav-cta a { background: var(--accent); color: #fff; text-align: center; font-weight: 700; }
+  .bar-nav .nav-cta a:hover, .bar-nav .nav-cta a[aria-current="page"] { background: var(--accent-press); color: #fff; }
+  .ptitle h1, .ptitle-lead, .ptitle-jump { grid-column: 1 / -1; justify-self: start; }
   .nai-photo, .nai-screen, .nai-facts, .nai-acts { grid-column: 1 / span 12; }
   .nai-screen { flex-direction: row; gap: 20px; align-items: flex-end; padding: 24px 24px 0; }
   .nai-screen p { flex: 1; align-self: center; }
@@ -475,6 +511,11 @@ a.tile:hover .t-bg { transform: scale(1.04); }
   .t-work { padding: 26px 22px; }
   .t-list { grid-template-columns: 1fr 1fr; }
   .t-list li { min-height: 52px; padding: 8px 12px; font-size: 16px; }
+  .ptitle { padding: 32px 20px 24px; gap: 14px; }
+  .ptitle h1 { font-size: 48px; }
+  .ptitle-jump { grid-template-columns: 1fr 1fr; }
+  .ptitle + .ifsec, .ptitle + .stock { padding-top: 8px; }
+  .t-page .contact .contact-in { margin-top: 40px; }
   .stock { padding: 64px var(--edge); }
   .stock-head { padding: 0 8px; margin-bottom: 28px; }
   .s-app { padding: 28px 22px 24px; }

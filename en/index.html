@@ -2,19 +2,18 @@
 <!--
 ================================================================================
  파일명: en/index.html · TELOS Co., Ltd. 영어 첫 화면
- 버전: 2.0.0 · 2026-12-01 한국어 첫 화면(/ · PR #23)의 새 박스 판과 같은 짜임으로 바꿈(옛 모자이크 판 · 만든 것 판을 뺌)
- - 한국어 첫 화면(/)의 짝(hreflang ko · en · x-default) · 같은 틀(css/home.css · js/home.js)
- - 첫 화면 = 사업마다 박스 하나(회사 · 나이노트 · IF · 크레스트 · 알렉스강 · 콩닥하루 · 순환체력 코치 · 백 살 감나무 · 일 맡기기)
- - 그 아래 차례도 한국어와 같음: 나이노트 · 그 밖의 앱 · IF · 주식(크레스트 · 알렉스강) · 일 맡기기 · 회사 · 묻고 답하기 · 문의
- - 사실은 사실카드(F-번호) 또는 옛 /en/ 문구만 · 대표 영문 이름 · 영문 주소(서류용)는 쓰지 않음
- - 크레스트는 대표 개인사업 「나온」 운영 · 텔로스 서비스 아님(F-042) · 수익 · 종목 권유 문구 없음
-   크레스트 앱 이름 · 네 상태 · 동영상 강의는 사실카드에 아직 없어 영어판에는 쓰지 않음(신호 막대는 글 없는 꾸밈)
- - 받기 단추 캠페인 en_* (utm_source 는 한국어와 같은 telos_home) · 누름 세기(js/click-count.js) · 본문 바로가기 · 태그 관리자 틀 이름 유지
- - /en/if/ 링크 유지(위 메뉴 · IF 칸 · 묻고 답하기 · 바닥글)
+ 버전: 2.1.0 · 2026-12-01 메뉴 개편(대표 L-969 「영어도 똑같은 형태로」) · 한국어 첫 화면(/)과 같이 박스 판까지만
+ - 상단바 = Apps · Game · Stocks · Work with us · Blog (Korean) · About · 한국어 · Contact · 누르면 묶음마다 따로 쪽
+   /en/apps/ · /en/game/ · /en/invest/ · /en/work/ · /en/about/ · /en/contact/ (한국어 짝 /apps/ 등 · hreflang)
+ - 옛 절은 글자 그대로 새 쪽으로 옮김(새 사실 없음) · 옛 닻(/en/#nainote 등)은 <head> 맨 앞 스크립트가 새 쪽으로 넘김
+ - 사실은 사실카드(F-번호) 또는 옛 /en/ 문구만 · 크레스트는 대표 개인사업 「나온」 운영 · 텔로스 서비스 아님(F-042)
+ - 받기 단추 캠페인 en_* 그대로 · 누름 세기(js/click-count.js) · 본문 바로가기 · 태그 관리자 틀 이름 유지
 ================================================================================
 -->
 <html lang="en">
 <head>
+<!-- 옛 닻(/#crest 등)은 새 쪽으로 넘김 · 다른 스크립트보다 먼저(통계가 두 번 세지 않게) -->
+<script>(function(){var m={"nainote":"/en/apps/#nainote","apps":"/en/apps/","app-kongdak":"/en/apps/#app-kongdak","app-police":"/en/apps/#app-police","app-gam":"/en/apps/#app-gam","if":"/en/game/","game":"/en/game/","stock":"/en/invest/","crest":"/en/invest/","lectures":"/en/invest/#lectures","work":"/en/work/","about":"/en/about/","company":"/en/about/","faq":"/en/contact/#faq","contact":"/en/contact/"},h=location.hash.slice(1);if(h&&Object.prototype.hasOwnProperty.call(m,h))location.replace(m[h]);})();</script>
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -88,7 +87,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </script>
 
 <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-<link rel="stylesheet" href="/css/home.css?v=20261201e">
+<link rel="stylesheet" href="/css/home.css?v=20261201f">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' font-weight='bold'>T</text></svg>">
 </head>
 <body class="t-home t-en"><style>.skip-link{position:absolute;left:-9999px;top:8px;z-index:10000;padding:10px 16px;background:#111;color:#fff;font-weight:700;border-radius:6px;text-decoration:none}.skip-link:focus{left:8px}</style><a class="skip-link" href="#hero">Skip to main content</a>
@@ -104,16 +103,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </a>
     <nav class="bar-nav" id="barNav" aria-label="Main menu">
       <ul>
-        <li><a href="#nainote">Nainote</a></li>
-        <li><a href="#apps">Apps</a></li>
-        <li><a href="/en/if/">IF, the game</a></li>
-        <li><a href="#stock">CREST</a></li>
-        <li><a href="#work">Work with us</a></li>
-        <li><a href="#about">About</a></li>
+        <li><a href="/en/apps/">Apps</a></li>
+        <li><a href="/en/game/">Game</a></li>
+        <li><a href="/en/invest/">Stocks</a></li>
+        <li><a href="/en/work/">Work with us</a></li>
+        <li><a href="/blog/" hreflang="ko">Blog (Korean)</a></li>
+        <li><a href="/en/about/">About</a></li>
         <li><a href="/" lang="ko" hreflang="ko">한국어</a></li>
+        <li class="nav-cta"><a href="/en/contact/">Contact</a></li>
       </ul>
     </nav>
-    <a class="btn bar-cta" href="#contact">Contact</a>
+    <a class="btn bar-cta" href="/en/contact/">Contact</a>
     <button class="bar-toggle" id="barToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="barNav"><span></span><span></span><span></span></button>
   </div>
 </header>
@@ -125,18 +125,18 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <h1 id="heroTitle">What TELOS does</h1>
     <p class="intro-lead">TELOS Co., Ltd. is based in Sejong-si, Republic of Korea. We make apps and games, and we build apps, websites and work automation for clients. CREST, a stock sell-signal subscription service, is run by Naon, a separate business owned by our CEO.</p>
     <ul class="jump" aria-label="Go to">
-      <li><a href="#nainote" style="--c:var(--c-nainote)">Nainote</a></li>
-      <li><a href="#if" style="--c:var(--c-if-mark)">IF, the game</a></li>
-      <li><a href="#app-kongdak" style="--c:var(--c-kongdak)">Kongdak Haru</a></li>
-      <li><a href="#app-police" style="--c:var(--c-police)">Police Fitness Coach</a></li>
-      <li><a href="#app-gam" style="--c:var(--c-gam)">Persimmon tree</a></li>
-      <li><a href="#stock" style="--c:var(--c-crest-mark)">CREST</a></li>
-      <li><a href="#lectures" style="--c:var(--c-lecture)">Alex Kang</a></li>
-      <li><a href="#work" style="--c:var(--c-work)">Work with us</a></li>
+      <li><a href="/en/apps/#nainote" style="--c:var(--c-nainote)">Nainote</a></li>
+      <li><a href="/en/game/" style="--c:var(--c-if-mark)">IF, the game</a></li>
+      <li><a href="/en/apps/#app-kongdak" style="--c:var(--c-kongdak)">Kongdak Haru</a></li>
+      <li><a href="/en/apps/#app-police" style="--c:var(--c-police)">Police Fitness Coach</a></li>
+      <li><a href="/en/apps/#app-gam" style="--c:var(--c-gam)">Persimmon tree</a></li>
+      <li><a href="/en/invest/" style="--c:var(--c-crest-mark)">CREST</a></li>
+      <li><a href="/en/invest/#lectures" style="--c:var(--c-lecture)">Alex Kang</a></li>
+      <li><a href="/en/work/" style="--c:var(--c-work)">Work with us</a></li>
     </ul>
     <div class="intro-acts">
-      <a class="btn btn-light" href="#contact">Contact us<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-      <a class="tlink" href="#about">About TELOS</a>
+      <a class="btn btn-light" href="/en/contact/">Contact us<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      <a class="tlink" href="/en/about/">About TELOS</a>
     </div>
   </div>
 
@@ -150,292 +150,46 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <a class="btn btn-light" href="https://play.google.com/store/apps/details?id=com.naoncare&amp;referrer=utm_source%3Dtelos_home%26utm_medium%3Dweb%26utm_campaign%3Den_elder_top" target="_blank" rel="noopener noreferrer">Get parent app</a>
         <a class="btn btn-ghost" href="https://play.google.com/store/apps/details?id=com.naoncare.guardian&amp;referrer=utm_source%3Dtelos_home%26utm_medium%3Dweb%26utm_campaign%3Den_guardian_top" target="_blank" rel="noopener noreferrer">Get children's app</a>
       </div>
-      <p class="t-links"><a href="#nainote">More about Nainote</a><a href="https://app.telos.it.kr/" target="_blank" rel="noopener">Web version for iPhone</a></p>
+      <p class="t-links"><a href="/en/apps/#nainote">More about Nainote</a><a href="https://app.telos.it.kr/" target="_blank" rel="noopener">Web version for iPhone</a></p>
     </div>
   </article>
 
-  <a class="tile t-if" href="#if" style="--i:2">
+  <a class="tile t-if" href="/en/game/" style="--i:2">
     <img class="t-bg" src="/en/if/img/boulevard-1914-evening-1200.webp" srcset="/en/if/img/boulevard-1914-evening-800.webp 800w, /en/if/img/boulevard-1914-evening-1200.webp 1200w" sizes="(max-width: 1100px) 100vw, 58vw" alt="Scene artwork from IF: a wide city boulevard at dusk in 1914, with gas lamps" width="1200" height="675">
     <div class="t-plate"><h2>IF (working title)</h2><span>An alternate history life sim · In development</span></div>
   </a>
 
-  <a class="tile t-crest" href="#stock" style="--i:3">
+  <a class="tile t-crest" href="/en/invest/" style="--i:3">
     <h2>CREST</h2>
     <p class="t-what">A stock sell-signal subscription service</p>
     <span class="signal" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
     <p class="t-op">Run by Naon, a separate business owned by our CEO</p>
   </a>
 
-  <a class="tile t-lecture" href="#lectures" style="--i:4">
+  <a class="tile t-lecture" href="/en/invest/#lectures" style="--i:4">
     <h2>Alex Kang</h2>
     <p class="t-what">Our CEO's pen name · six books on stocks · a YouTube channel in Korean</p>
     <svg class="play" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="none" stroke="currentColor" stroke-width="3"/><path d="M26 20 L46 32 L26 44 Z" fill="currentColor"/></svg>
   </a>
 
-  <a class="tile t-app c-kongdak" href="#app-kongdak" style="--i:5">
+  <a class="tile t-app c-kongdak" href="/en/apps/#app-kongdak" style="--i:5">
     <img class="t-bg" src="/apps/kongdak-haru/hero.webp" alt="Kongdak Haru artwork" width="1024" height="500" loading="lazy">
     <div class="t-plate"><h2>Kongdak Haru</h2><span>A pet, small tasks and mood notes</span></div>
   </a>
-  <a class="tile t-app c-police" href="#app-police" style="--i:6">
+  <a class="tile t-app c-police" href="/en/apps/#app-police" style="--i:6">
     <img class="t-bg" src="/images/home/police-train-1600.webp" srcset="/images/home/police-train-900.webp 900w, /images/home/police-train-1600.webp 1600w" sizes="(max-width: 1100px) 100vw, 58vw" alt="Police Fitness Coach artwork: a test taker jumping a hurdle in an indoor training hall" width="1600" height="1067" loading="lazy">
     <div class="t-plate"><h2>Police Fitness Coach</h2><span>Training for the police fitness test</span></div>
   </a>
-  <a class="tile t-app c-gam" href="#app-gam" style="--i:7">
+  <a class="tile t-app c-gam" href="/en/apps/#app-gam" style="--i:7">
     <img class="t-bg" src="/images/home/gamnamu.webp" alt="The 100-year persimmon tree web tool: a tree with persimmons" width="720" height="378" loading="lazy">
     <div class="t-plate"><h2>100-year persimmon tree</h2><span>Counting visits with your parents</span></div>
   </a>
 
-  <a class="tile t-work" href="#work" style="--i:8">
+  <a class="tile t-work" href="/en/work/" style="--i:8">
     <div><h2>Work with us</h2>
     <p class="t-what">Hire us, and we build it ourselves</p></div>
     <ul class="t-list"><li>Apps and websites</li><li>Work automation</li><li>Excel macros (VBA)</li><li>Lecture inquiries</li></ul>
   </a>
-</section>
-
-<!-- ② 나이노트(대표 제품) · 옛 닻 #nainote 유지 -->
-<section class="sec" id="nainote" aria-labelledby="naiTitle">
-  <div class="sec-head" data-r>
-    <h2 id="naiTitle">Nainote, our flagship app</h2>
-    <p>A walking app for older parents and their children.</p>
-  </div>
-  <p class="nai-lead" data-r>Nainote measures a parent's walking every day and compares it with that parent's own usual walking. When it changes, the children are told. The parent only needs to carry the phone. Nainote is not a medical assessment.</p>
-  <div class="nai-grid">
-    <figure class="nai-photo" data-r>
-      <img src="/images/home/nainote-bench.webp" alt="Two older people resting side by side on a bench by the sea" width="720" height="480" loading="lazy">
-      <figcaption class="nai-note"><b>Nothing to press</b>Steps add up without opening the app, and the app notices on its own when a walk outdoors begins.</figcaption>
-    </figure>
-    <div class="nai-screen" data-r style="--i:1">
-      <p>The children's app, as it is: the parent's walking health at the top</p>
-      <img src="/images/home/nainote-walk-health.webp" alt="Nainote children's app screen with a gauge pointing to steady" width="600" height="1020" loading="lazy">
-    </div>
-    <dl class="nai-facts" data-r>
-      <div><dt>Price</dt><dd>Free</dd></div>
-      <div><dt>Parent's phone</dt><dd>Android app</dd></div>
-      <div><dt>Children</dt><dd>Android app, or the web version on iPhone</dd></div>
-      <div><dt>Compared with</dt><dd>The parent's own usual walking</dd></div>
-    </dl>
-    <div class="nai-acts" data-r style="--i:1">
-      <a class="btn btn-nai" href="https://play.google.com/store/apps/details?id=com.naoncare&amp;referrer=utm_source%3Dtelos_home%26utm_medium%3Dweb%26utm_campaign%3Den_elder_mid" target="_blank" rel="noopener noreferrer">Get parent app</a>
-      <a class="btn btn-plain" href="https://play.google.com/store/apps/details?id=com.naoncare.guardian&amp;referrer=utm_source%3Dtelos_home%26utm_medium%3Dweb%26utm_campaign%3Den_guardian_mid" target="_blank" rel="noopener noreferrer">Get children's app</a>
-    </div>
-    <div class="nai-more">
-      <a href="/nainote/" hreflang="ko" data-r><b>Nainote page (Korean)</b><span>The full introduction, privacy and questions</span></a>
-      <a href="https://app.telos.it.kr/" target="_blank" rel="noopener" data-r style="--i:1"><b>Web version for iPhone</b><span>Children who use an iPhone can sign in, link to a parent and see the walking record and reports in a browser. The parent's phone still needs the Android app.</span></a>
-      <a href="/install-parents/?utm_source=telos_home&amp;utm_medium=web&amp;utm_campaign=en_install_mid" hreflang="ko" data-r style="--i:2"><b>Setup guide (Korean)</b><span>How to set up Nainote on a parent's phone, on one page</span></a>
-    </div>
-  </div>
-</section>
-
-<!-- ③ 그 밖의 앱과 웹: 한 줄에 한 앱 · 첫 화면 박스가 여기로 옴(#app-*) -->
-<section class="sec" id="apps" aria-labelledby="appsTitle">
-  <div class="apps">
-    <div class="apps-rail" data-r>
-      <h2 id="appsTitle">Other apps and tools</h2>
-      <p>On Google Play and on the web. The app pages are in Korean.</p>
-    </div>
-    <div class="strips">
-      <a class="strip c-kongdak" id="app-kongdak" href="/apps/kongdak-haru/" hreflang="ko" data-r>
-        <div class="strip-imgs">
-          <span class="strip-text">Do a small task, like drinking a glass of water or opening a window, and your pet gains the energy to go on a trip. Free, with no ads.</span>
-          <img src="/apps/kongdak-haru/hero.webp" alt="Kongdak Haru banner" width="1024" height="500" loading="lazy">
-          <img src="/apps/kongdak-haru/shot1.webp" alt="Kongdak Haru app screen 1" width="360" height="640" loading="lazy">
-          <img src="/apps/kongdak-haru/shot2.webp" alt="Kongdak Haru app screen 2" width="360" height="640" loading="lazy">
-          <img src="/apps/kongdak-haru/shot3.webp" alt="Kongdak Haru app screen 3" width="360" height="640" loading="lazy">
-        </div>
-        <div class="strip-cap"><b>Kongdak Haru</b><span>A pet, small tasks and mood notes · Android</span><em>Released 2026-11-25</em></div>
-      </a>
-      <a class="strip c-police" id="app-police" href="/apps/police-fitness/" hreflang="ko" data-r>
-        <div class="strip-imgs">
-          <span class="strip-text">Pick your test date and current level, and it plans your training week by week until the test. Free, with no ads.</span>
-          <img src="/images/home/police-train-900.webp" alt="Police Fitness Coach artwork: a test taker jumping a hurdle in an indoor training hall" width="900" height="600" loading="lazy">
-          <img src="/apps/police-fitness/shot1.webp" alt="Police Fitness Coach app screen 1" width="360" height="640" loading="lazy">
-          <img src="/apps/police-fitness/shot2.webp" alt="Police Fitness Coach app screen 2" width="360" height="640" loading="lazy">
-          <img src="/apps/police-fitness/shot3.webp" alt="Police Fitness Coach app screen 3" width="360" height="640" loading="lazy">
-        </div>
-        <div class="strip-cap"><b>Police Fitness Coach</b><span>Training for the Korean police fitness test · Android</span><em>Released 2026-11-26</em></div>
-      </a>
-      <a class="strip c-gam" id="app-gam" href="/lab/gamnamu/" hreflang="ko" data-r>
-        <div class="strip-imgs">
-          <span class="strip-text">Enter your parents' age and how many times a year you see them, and a persimmon tree counts how many more visits there may be before they turn 100.</span>
-          <img src="/images/home/gamnamu.webp" alt="The 100-year persimmon tree web tool" width="720" height="378" loading="lazy">
-        </div>
-        <div class="strip-cap"><b>100-year persimmon tree</b><span>A small web tool · Korean</span><em>Live</em></div>
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- ④ 게임 IF(가제) · 개발 중 · 영어 소개 /en/if/ 로 이어짐 -->
-<section class="ifsec" id="if" aria-labelledby="ifTitle">
-  <div class="if-grid">
-    <figure class="if-pic shutter">
-      <img src="/en/if/img/boulevard-1914-evening-1200.webp" srcset="/en/if/img/boulevard-1914-evening-800.webp 800w, /en/if/img/boulevard-1914-evening-1200.webp 1200w, /en/if/img/boulevard-1914-evening-1600.webp 1600w" sizes="(max-width: 1100px) 100vw, 66vw" alt="Scene artwork from IF: a wide city boulevard at dusk, with a tram and gas lamps" width="1600" height="900" loading="lazy">
-    </figure>
-    <div class="if-copy" data-r>
-      <h2 id="ifTitle">IF</h2>
-      <p class="if-sub">(working title) · An alternate history life sim</p>
-      <p>You remember the future. Money, war, politics or love: which road will you take through the 20th century?</p>
-      <ul class="if-facts">
-        <li>For adult players. Some scenes deal with war, crime and intimacy.</li>
-        <li>In development: features may change. English first. Price, release date and platforms have not been announced.</li>
-      </ul>
-      <a class="btn" href="/en/if/">See the game<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-    </div>
-    <div class="if-row">
-      <figure data-r><img src="/en/if/img/bank-queue-1914-800.webp" alt="Scene artwork from IF: a long queue outside a bank" width="800" height="450" loading="lazy"><figcaption><b>Money</b>A bank queue</figcaption></figure>
-      <figure data-r style="--i:1"><img src="/en/if/img/railway-station-1914-800.webp" alt="Scene artwork from IF: soldiers and families on a railway platform" width="800" height="450" loading="lazy"><figcaption><b>War</b>A railway station</figcaption></figure>
-      <figure data-r style="--i:2"><img src="/en/if/img/committee-room-1914-800.webp" alt="Scene artwork from IF: a committee room with a long green table" width="800" height="450" loading="lazy"><figcaption><b>Politics</b>A committee room</figcaption></figure>
-      <figure data-r style="--i:3"><img src="/en/if/img/park-bench-1915-800.webp" alt="Scene artwork from IF: two people on a park bench under autumn trees" width="800" height="450" loading="lazy"><figcaption><b>Love</b>A park bench</figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<!-- ⑤ 주식: 크레스트 · 알렉스강 · 크레스트 = 대표 개인사업 「나온」 운영(F-042) · 텔로스 서비스 아님
-     · 책 F-016 · 유튜브 F-041 · F-069 · 카페 F-040 · 문화센터 강의 F-015(지난 이력) · 수익 · 종목 권유 말 없음 · 옛 닻 #crest 유지 -->
-<section class="stock" id="stock" aria-labelledby="stockTitle">
-  <span class="anchor" id="crest"></span>
-  <div class="stock-head" data-r>
-    <h2 id="stockTitle">Stocks: CREST and Alex Kang</h2>
-    <p>CREST is run by Naon, a separate business owned by our CEO. It is not a TELOS Co., Ltd. service.</p>
-  </div>
-  <div class="stock-grid">
-    <article class="s-app" data-r aria-labelledby="sApp">
-      <h3 id="sApp">CREST</h3>
-      <p>A stock sell-signal subscription service. Overseas, it is at sellsignal.net. In Korea, it is at sellsignal.kr.</p>
-      <ol class="meter" aria-hidden="true"><li></li><li></li><li></li><li></li></ol>
-      <div class="s-acts">
-        <a class="btn btn-crest" href="https://www.sellsignal.net/" target="_blank" rel="noopener">Open sellsignal.net<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-        <a class="tlink" href="https://www.sellsignal.kr/" target="_blank" rel="noopener" hreflang="ko">sellsignal.kr (Korean)</a>
-      </div>
-    </article>
-    <article class="s-lec" id="lectures" data-r style="--i:1" aria-labelledby="sLec">
-      <svg class="play" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="none" stroke="currentColor" stroke-width="3"/><path d="M26 20 L46 32 L26 44 Z" fill="currentColor"/></svg>
-      <h3 id="sLec">Stocks on YouTube</h3>
-      <p>Our CEO runs the stock channel <span lang="ko">「알렉스강」</span> (Alex Kang) on YouTube, in Korean.</p>
-      <a class="btn btn-light" href="https://www.youtube.com/@%EC%95%8C%EB%A0%89%EC%8A%A4%EA%B0%9579" target="_blank" rel="noopener">Watch on YouTube</a>
-    </article>
-    <article class="s-alex" data-r style="--i:2" aria-labelledby="sAlex">
-      <h3 id="sAlex">Alex Kang</h3>
-      <p>Our CEO is the author of six books on stocks, under the pen name Alex Kang.</p>
-      <p>Our CEO also runs the Naver cafe <span lang="ko">「알렉스강의 주식이야기」</span>, in Korean.</p>
-      <p>Our CEO gave economics and stock classes at the E-mart Culture Center in Sejong (2024.07 to 2025.03).</p>
-    </article>
-  </div>
-  <p class="stock-more" data-r>There is more on CREST's own sites. <a class="tlink" href="https://www.sellsignal.net/" target="_blank" rel="noopener">sellsignal.net (English)</a> · <a class="tlink" href="https://www.sellsignal.kr/" target="_blank" rel="noopener" hreflang="ko">sellsignal.kr (Korean)</a></p>
-</section>
-
-<!-- ⑥ 일 맡기기 · 강의 · 사실 = F-033 · F-054 · F-055 · F-056 · F-013 · 이름 · 연락처 받는 칸 없음 -->
-<section class="sec" id="work" aria-labelledby="workTitle">
-  <div class="sec-head" data-r>
-    <h2 id="workTitle">Work with us</h2>
-    <p>The apps and systems we build and run ourselves are our proof. TELOS Co., Ltd. is a Korean corporation that can issue tax invoices.</p>
-  </div>
-  <div class="work">
-    <article class="w-card w-dev" data-r>
-      <h3>Apps and websites</h3>
-      <p class="w-big">40+</p>
-      <p>We build and run the two Nainote Android apps and more than 40 server functions, our company admin screens, screens for local governments and institutions, and this website.</p>
-    </article>
-    <article class="w-card w-auto" data-r style="--i:1">
-      <h3>Work automation</h3>
-      <p>We build and run automations that collect freelance-marketplace and public-notice posts and keep only the new ones in a table, download receipt PDFs from the invoices in our email into monthly folders, and write blog posts and ask search engines to index them.</p>
-    </article>
-    <article class="w-card w-xls" data-r style="--i:2">
-      <h3>Excel macros (VBA)</h3>
-      <p>We turn repetitive work in your Excel files into Excel macros (VBA). We take a one-page rule sheet, build the macro, test it on a copy of your file and give you a user guide.</p>
-    </article>
-    <article class="w-card w-edu" data-r style="--i:3">
-      <h3>Lectures and training</h3>
-      <p>Our CEO taught mechanical engineering at the Korea Military Academy (2015.01 to 2016.02).</p>
-      <p>We take inquiries about lectures on work automation and using AI.</p>
-    </article>
-    <div class="w-ask" data-r style="--i:4">
-      <p>Email us what you need, and we will reply with the scope and schedule.</p>
-      <a class="btn" href="mailto:contact@telos.it.kr?subject=Work%20inquiry">Email us about work<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-    </div>
-  </div>
-</section>
-
-<!-- ⑦ 회사 소개 · 옛 닻 #about 유지 · 대표 이력 F-013 · F-011 · F-016(바깥 「가」)
-     · 신고 · 출원 다섯 줄 = F-020 · F-022(두 줄만) · F-025 · F-026 · 바깥 「공문 · 홈페이지」(2026-12-01 대표 「둘 다 싣어」 · L-958)
-     · 특허 · 상표는 출원(미등록) · 영어는 application filed · pending 만(registered · granted · certified 쓰지 않음) · 숫자는 카드 그대로 -->
-<section class="sec" id="about" aria-labelledby="aboutTitle">
-  <div class="sec-head" data-r>
-    <h2 id="aboutTitle">About TELOS</h2>
-    <p>TELOS Co., Ltd. · <span lang="ko">주식회사 텔로스</span></p>
-  </div>
-  <div class="co">
-    <div class="co-say" data-r>
-      <p>Telos means an ultimate purpose. We want technology to sit usefully beside people's time, so we make apps and games.</p>
-      <img src="/images/logo_white.png" alt="TELOS Co., Ltd." width="213" height="46" loading="lazy">
-    </div>
-    <dl class="co-facts" data-r style="--i:1">
-      <div><dt>Company</dt><dd>TELOS Co., Ltd.</dd></div>
-      <div><dt>Based in</dt><dd>Sejong-si, Republic of Korea</dd></div>
-      <div><dt>Email</dt><dd>contact@telos.it.kr</dd></div>
-      <div><dt>Phone</dt><dd>+82 507-1393-5864</dd></div>
-      <div class="wide"><dt>Our CEO</dt><dd>Former professor of mechanical engineering at the Korea Military Academy · M.S. in mechanical engineering, KAIST · author of six books on stocks (pen name Alex Kang)</dd></div>
-    </dl>
-    <div class="co-trust">
-      <div data-r><b>Venture company</b><span>Confirmed · valid until <span class="nb">2029-08-04</span></span></div>
-      <div data-r style="--i:1"><b>Software business</b><span>Report filed</span></div>
-      <div data-r style="--i:2"><b>Location-based service business</b><span>Report filed · No. 1557</span></div>
-      <div data-r style="--i:3"><b>Patent</b><span>Application filed · <span class="nb">10-2025-0185553</span> · pending</span></div>
-      <div data-r style="--i:4"><b>Trademark 「텔로스 TELOS」</b><span>Application filed · <span class="nb">40-2026-0084603</span> · pending</span></div>
-    </div>
-  </div>
-</section>
-
-<!-- ⑧ 자주 묻는 질문(한국어 첫 화면과 같은 차례 · 기관 도입 물음은 뺌) -->
-<section class="sec" id="faq" aria-labelledby="faqTitle">
-  <div class="faq">
-    <div class="faq-head" data-r>
-      <h2 id="faqTitle">Questions</h2>
-      <p>Anything else? Write to contact@telos.it.kr.</p>
-    </div>
-    <div class="faq-list">
-      <details class="qa" data-r><summary>How much does Nainote cost?<span class="qa-plus" aria-hidden="true"></span></summary><div class="qa-a"><p>Nainote is free. That goes for both the parent app and the children's app.</p></div></details>
-      <details class="qa" data-r><summary>Does Nainote work on iPhone?<span class="qa-plus" aria-hidden="true"></span></summary><div class="qa-a"><p>The parent's phone needs the Android app. Children can use the Android app, or on iPhone, the web version (<a href="https://app.telos.it.kr/" target="_blank" rel="noopener">app.telos.it.kr</a>) to see the parent's walking record.</p></div></details>
-      <details class="qa" data-r><summary>Is Nainote a medical service?<span class="qa-plus" aria-hidden="true"></span></summary><div class="qa-a"><p>No. It records walking and tells you which way it has moved compared with that parent's own usual walking. It is not a medical assessment.</p></div></details>
-      <details class="qa" data-r><summary>When and where will IF come out?<span class="qa-plus" aria-hidden="true"></span></summary><div class="qa-a"><p>IF is in development. We are planning English first. Price, release date and platforms have not been announced, and nothing is on sale now. Read more on the <a href="/en/if/">IF page</a>.</p></div></details>
-      <details class="qa" data-r><summary>Who is IF for?<span class="qa-plus" aria-hidden="true"></span></summary><div class="qa-a"><p>Adult players. Some scenes deal with war, crime and intimacy.</p></div></details>
-      <details class="qa" data-r><summary>Who runs CREST?<span class="qa-plus" aria-hidden="true"></span></summary><div class="qa-a"><p>Naon, a separate business owned by our CEO. It is not a TELOS Co., Ltd. service. There is more on CREST's own site (<a href="https://www.sellsignal.net/" target="_blank" rel="noopener">sellsignal.net</a>).</p></div></details>
-      <details class="qa" data-r><summary>Can we hire TELOS for a project?<span class="qa-plus" aria-hidden="true"></span></summary><div class="qa-a"><p>Yes. We build apps and websites, work automation and Excel macros (VBA). Send what you need to contact@telos.it.kr.</p></div></details>
-    </div>
-  </div>
-</section>
-
-<!-- ⑨ 문의 · 옛 닻 #contact 유지 · 이름 · 연락처 받는 칸 없음 -->
-<section class="contact" id="contact" aria-labelledby="contactTitle">
-  <div class="marquee" aria-hidden="true">
-    <img src="/en/if/img/coffee-house-1914-800.webp" alt="" width="800" height="450" loading="lazy">
-    <img src="/images/home/nainote-bench.webp" alt="" width="720" height="480" loading="lazy">
-    <img src="/apps/kongdak-haru/hero.webp" alt="" width="1024" height="500" loading="lazy">
-    <img src="/en/if/img/park-bench-1915-800.webp" alt="" width="800" height="450" loading="lazy">
-    <img src="/images/home/gamnamu.webp" alt="" width="720" height="378" loading="lazy">
-    <img src="/images/home/police-train-900.webp" alt="" width="900" height="600" loading="lazy">
-    <img src="/images/home/nainote-friends.webp" alt="" width="720" height="405" loading="lazy">
-    <img src="/en/if/img/boulevard-1914-summer-800.webp" alt="" width="800" height="450" loading="lazy">
-    <img src="/en/if/img/coffee-house-1914-800.webp" alt="" width="800" height="450" loading="lazy">
-    <img src="/images/home/nainote-bench.webp" alt="" width="720" height="480" loading="lazy">
-    <img src="/apps/kongdak-haru/hero.webp" alt="" width="1024" height="500" loading="lazy">
-    <img src="/en/if/img/park-bench-1915-800.webp" alt="" width="800" height="450" loading="lazy">
-    <img src="/images/home/gamnamu.webp" alt="" width="720" height="378" loading="lazy">
-    <img src="/images/home/police-train-900.webp" alt="" width="900" height="600" loading="lazy">
-    <img src="/images/home/nainote-friends.webp" alt="" width="720" height="405" loading="lazy">
-    <img src="/en/if/img/boulevard-1914-summer-800.webp" alt="" width="800" height="450" loading="lazy">
-  </div>
-  <div class="contact-in">
-    <div class="contact-say">
-      <h2 id="contactTitle" data-r>Contact</h2>
-      <p data-r>Write to us about the game, our apps or working together. We reply on Korean working days.</p>
-    </div>
-    <div class="cells">
-      <a class="cell" href="mailto:contact@telos.it.kr" data-r><span>Email</span><b>contact@telos.it.kr</b></a>
-      <a class="cell" href="tel:+82-507-1393-5864" data-r style="--i:1"><span>Phone</span><b>+82 507-1393-5864</b></a>
-      <button class="cell is-inverse" type="button" id="copyMail" data-mail="contact@telos.it.kr" data-r style="--i:2"><span id="copyMailNote">One tap copies it</span><b>Copy email address</b></button>
-    </div>
-  </div>
 </section>
 </main>
 
@@ -452,14 +206,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
     <div class="foot-col">
       <h3>What we do</h3>
-      <a href="#work">Work with us</a>
-      <a href="#stock">CREST and Alex Kang</a>
+      <a href="/en/work/">Work with us</a>
+      <a href="/en/invest/">CREST and Alex Kang</a>
       <a href="https://www.youtube.com/@%EC%95%8C%EB%A0%89%EC%8A%A4%EA%B0%9579" target="_blank" rel="noopener">YouTube (Korean)</a>
     </div>
     <div class="foot-col">
       <h3>Read</h3>
       <a href="/blog/" hreflang="ko">Blog (Korean)</a>
       <a href="/install-parents/?utm_source=telos_home&amp;utm_medium=web&amp;utm_campaign=en_install_footer" hreflang="ko">Setup guide (Korean)</a>
+      <a href="/en/about/">About TELOS</a>
       <a href="/" lang="ko" hreflang="ko">한국어 사이트</a>
     </div>
     <div class="foot-col">
