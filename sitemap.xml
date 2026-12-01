@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://www.telos.it.kr/</loc></url>
+<url><loc>https://www.telos.it.kr/nainote/</loc></url>
+<url><loc>https://www.telos.it.kr/en/</loc></url>
+<url><loc>https://www.telos.it.kr/en/if/</loc></url>
 <url><loc>https://www.telos.it.kr/install-parents/</loc></url>
 <url><loc>https://www.telos.it.kr/guide/parents-steps/</loc></url>
 <url><loc>https://www.telos.it.kr/lab/gamnamu/</loc></url>
