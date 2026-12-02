@@ -53,7 +53,11 @@ HEALTH_NOTE = ("이 글은 걷기와 건강에 관한 연구와 책을 쉽게 �
                "개인의 진료나 처방을 대신하지 않습니다. 운동을 새로 시작하시거나 늘리실 때는 몸 상태에 맞게 의료진과 상의해 주세요.")
 RESERVED = {"page", "category", "images", "_src", "feed.xml"}
 # ★사이트맵에 넣는 회사 페이지★ · 2026-12-01 첫 화면 개편: / = 회사 전체 · /nainote/ = 나이노트 상세 · /en/ · /en/if/ = 영어(게임 IF) — 콘솔·인증·기관·연동 페이지는 넣지 않는다(검색에 보일 까닭이 없다).
-STATIC_PAGES = ["/", "/nainote/", "/en/", "/en/if/", "/install-parents/", "/guide/parents-steps/", "/lab/gamnamu/", "/privacy.html", "/terms.html", "/location-terms.html", "/notice.html", "/opensource.html",
+STATIC_PAGES = ["/", "/nainote/", "/en/", "/en/if/",
+                # 2026-12-01 메뉴 개편(L-968 · L-969): 첫 화면은 박스 판까지만 · 상단바 묶음마다 따로 쪽(한국어 · 영어 짝)
+                "/apps/", "/game/", "/invest/", "/work/", "/about/", "/contact/",
+                "/en/apps/", "/en/game/", "/en/invest/", "/en/work/", "/en/about/", "/en/contact/",
+                "/install-parents/", "/guide/parents-steps/", "/lab/gamnamu/", "/privacy.html", "/terms.html", "/location-terms.html", "/notice.html", "/opensource.html",
                 # 텔로스 다른 앱 소개 쪽 · 처리방침(ND-012 · 2026-11-26 · 구글에서 앱 이름으로 찾으면 나오게) · /lab/maumpet/ 은 noindex 라 넣지 않음
                 "/apps/kongdak-haru/", "/apps/police-fitness/", "/privacy/maumpet/", "/privacy/policefit/"]
 # 분류 목록 쪽 맨 위에 붙는 안내(ND-012) · 분류 이름 → html
@@ -465,12 +469,18 @@ def build_llms(posts: list[dict]) -> None:
         "## 회사와 앱",
         f"- [주식회사 텔로스]({SITE}/): 텔로스가 만든 앱 · 웹 도구와 개발 중인 게임 IF(가제)를 한 쪽에 모은 회사 첫 화면.",
         f"- [나이노트 소개]({SITE}/nainote/): {SITE_DESC} 나이노트는 무료입니다. 의학적 판정은 아닙니다.",
+        f"- [앱]({SITE}/apps/): 나이노트 · 콩닥하루 · 순환체력 코치 · 백 살 감나무를 모은 쪽(상단바 「앱」).",
+        f"- [게임 IF(가제)]({SITE}/game/): 개발 중인 대체역사 인생 게임 IF(가제)의 한국어 소개(상단바 「게임」). 가격 · 출시일 · 플랫폼은 알린 바 없습니다.",
+        f"- [투자]({SITE}/invest/): 크레스트(주식 앱 「매도의 기술」 · 주식 강의)와 알렉스강 소개(상단바 「투자」). 크레스트는 강윤혁 대표의 개인사업 「나온」이 운영합니다.",
+        f"- [외주 · 일 맡기기]({SITE}/work/): 앱 · 웹 개발, 업무 자동화, 엑셀 매크로(VBA), 강의 문의(상단바 「외주」).",
+        f"- [회사 소개]({SITE}/about/): 상호 · 대표 · 소재 · 신고 · 출원.",
+        f"- [문의하기]({SITE}/contact/): 전자우편 · 전화 · 자주 묻는 질문.",
         f"- [나이노트 설치 안내]({SITE}/install-parents/): 어르신 만보기 앱 나이노트. 부모님 폰은 안드로이드 앱, 자녀는 안드로이드 앱 또는 아이폰 웹판(https://app.telos.it.kr/)으로 씁니다. 나이노트는 무료입니다.",
         f"- [콩닥하루]({SITE}/apps/kongdak-haru/): 물 한 잔, 창문 열기 같은 작은 할 일을 하면 펫이 힘을 얻어 여행을 다녀오는 안드로이드 앱. 기분 기록과 마음 일기도 함께합니다.",
         f"- [순환체력 코치]({SITE}/apps/police-fitness/): 경찰 순환식 체력검사를 혼자 준비하는 분을 위한 안드로이드 훈련 앱. 주차별 계획, 구간 타이머, 내 기록으로 약한 종목 짚기.",
         f"- [백 살 감나무]({SITE}/lab/gamnamu/): 부모님 연세와 1년에 뵙는 횟수를 넣으면 100세까지 앞으로 몇 번 더 뵐 수 있는지 감나무로 헤아려 드리는 웹 도구.",
         f"- [IF (working title) · 영어 소개]({SITE}/en/if/): 주식회사 텔로스가 개발 중인 대체역사 인생 게임(가제 · 성인 플레이어용). 영어판을 먼저 계획하며 가격 · 출시일 · 플랫폼은 알린 바 없습니다.",
-        f"- [TELOS Co., Ltd. (English)]({SITE}/en/): 영어 회사 소개.",
+        f"- [TELOS Co., Ltd. (English)]({SITE}/en/): 영어 회사 소개. 묶음 쪽은 /en/apps/ · /en/game/ · /en/invest/ · /en/work/ · /en/about/ · /en/contact/.",
         "- 크레스트(sellsignal.kr · sellsignal.net)는 강윤혁 대표의 개인사업 「나온」이 운영하는 주식 매도 신호 구독 서비스이며, 주식회사 텔로스의 서비스가 아닙니다.",
         f"- [공지사항]({SITE}/notice.html)",
         f"- [개인정보처리방침]({SITE}/privacy.html)",
