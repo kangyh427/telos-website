@@ -2,7 +2,8 @@
 <!--
 ================================================================================
  파일명: en/index.html · TELOS Co., Ltd. 영어 첫 화면
- 버전: 2.1.0 · 2026-12-01 메뉴 개편(대표 L-969 「영어도 똑같은 형태로」) · 한국어 첫 화면(/)과 같이 박스 판까지만
+ 버전: 2.2.0 · 2026-12-02 한 장 판(대표 L-973 · L-969) · 한국어 첫 화면(/)과 같은 꼴: 회사 한 줄 + 박스 일곱 + 얇은 바닥글
+ 이전: 2.1.0 · 2026-12-01 메뉴 개편(대표 L-969 「영어도 똑같은 형태로」)
  - 상단바 = Apps · Game · Stocks · Work with us · Blog (Korean) · About · 한국어 · Contact · 누르면 묶음마다 따로 쪽
    /en/apps/ · /en/game/ · /en/invest/ · /en/work/ · /en/about/ · /en/contact/ (한국어 짝 /apps/ 등 · hreflang)
  - 옛 절은 글자 그대로 새 쪽으로 옮김(새 사실 없음) · 옛 닻(/en/#nainote 등)은 <head> 맨 앞 스크립트가 새 쪽으로 넘김
@@ -87,10 +88,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </script>
 
 <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-<link rel="stylesheet" href="/css/home.css?v=20261201f">
+<link rel="stylesheet" href="/css/home.css?v=20261201g">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' font-weight='bold'>T</text></svg>">
 </head>
-<body class="t-home t-en"><style>.skip-link{position:absolute;left:-9999px;top:8px;z-index:10000;padding:10px 16px;background:#111;color:#fff;font-weight:700;border-radius:6px;text-decoration:none}.skip-link:focus{left:8px}</style><a class="skip-link" href="#hero">Skip to main content</a>
+<body class="t-home t-one t-en"><style>.skip-link{position:absolute;left:-9999px;top:8px;z-index:10000;padding:10px 16px;background:#111;color:#fff;font-weight:700;border-radius:6px;text-decoration:none}.skip-link:focus{left:8px}</style><a class="skip-link" href="#hero">Skip to main content</a>
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe title="Google Tag Manager" src="https://www.googletagmanager.com/ns.html?id=GTM-5MKCW6RM"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
@@ -119,123 +120,77 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </header>
 
 <main>
-<!-- ① 첫 화면: 사업마다 박스 하나(한국어 첫 화면과 같은 판 · 같은 색) -->
-<section class="deck" id="hero" aria-labelledby="heroTitle">
-  <div class="tile t-intro" style="--i:0">
+<!-- 한 장 판(2026-12-02 · 대표 L-973 · L-969 영어도 같은 꼴): 회사 한 줄 + 사업 박스 일곱 -->
+<section class="one" id="hero" aria-labelledby="heroTitle">
+  <div class="one-head">
     <h1 id="heroTitle">What TELOS does</h1>
-    <p class="intro-lead">TELOS Co., Ltd. is based in Sejong-si, Republic of Korea. We make apps and games, and we build apps, websites and work automation for clients. CREST, a stock sell-signal subscription service, is run by Naon, a separate business owned by our CEO.</p>
-    <ul class="jump" aria-label="Go to">
-      <li><a href="/en/apps/#nainote" style="--c:var(--c-nainote)">Nainote</a></li>
-      <li><a href="/en/game/" style="--c:var(--c-if-mark)">IF, the game</a></li>
-      <li><a href="/en/apps/#app-kongdak" style="--c:var(--c-kongdak)">Kongdak Haru</a></li>
-      <li><a href="/en/apps/#app-police" style="--c:var(--c-police)">Police Fitness Coach</a></li>
-      <li><a href="/en/apps/#app-gam" style="--c:var(--c-gam)">Persimmon tree</a></li>
-      <li><a href="/en/invest/" style="--c:var(--c-crest-mark)">CREST</a></li>
-      <li><a href="/en/invest/#lectures" style="--c:var(--c-lecture)">Alex Kang</a></li>
-      <li><a href="/en/work/" style="--c:var(--c-work)">Work with us</a></li>
-    </ul>
-    <div class="intro-acts">
-      <a class="btn btn-light" href="/en/contact/">Contact us<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-      <a class="tlink" href="/en/about/">About TELOS</a>
-    </div>
+    <p>TELOS Co., Ltd. in Sejong, Korea makes apps and games, and builds apps, websites and work automation for clients.</p>
   </div>
 
-  <article class="tile t-nai" aria-labelledby="tNai" style="--i:1">
-    <img class="t-bg" src="/images/home/nainote-walk-1600.webp" srcset="/images/home/nainote-walk-900.webp 900w, /images/home/nainote-walk-1600.webp 1600w" sizes="(max-width: 1100px) 100vw, 60vw" alt="Nainote artwork: an older person walking on a spring park path" width="1600" height="1067" fetchpriority="high">
-    <div class="t-body">
-      <h2 id="tNai">Nainote</h2>
-      <p class="t-what">A walking app for older parents · Android</p>
-      <p>Nainote measures a parent's walking every day and compares it with that parent's own usual walking. When it changes, the children are told. <b>Free.</b></p>
-      <div class="t-acts">
-        <a class="btn btn-light" href="https://play.google.com/store/apps/details?id=com.naoncare&amp;referrer=utm_source%3Dtelos_home%26utm_medium%3Dweb%26utm_campaign%3Den_elder_top" target="_blank" rel="noopener noreferrer">Get parent app</a>
-        <a class="btn btn-ghost" href="https://play.google.com/store/apps/details?id=com.naoncare.guardian&amp;referrer=utm_source%3Dtelos_home%26utm_medium%3Dweb%26utm_campaign%3Den_guardian_top" target="_blank" rel="noopener noreferrer">Get children's app</a>
+  <div class="boxes">
+    <div class="box b-apps" style="--i:1">
+      <img class="box-bg" src="/images/home/nainote-walk-1600.webp" srcset="/images/home/nainote-walk-900.webp 900w, /images/home/nainote-walk-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" alt="Nainote artwork: an older person walking on a spring park path" width="1600" height="1067" fetchpriority="high">
+      <span class="box-go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+      <div class="box-txt">
+        <h2><a class="box-link" href="/en/apps/">Apps</a></h2>
+        <p>Nainote · Kongdak Haru · Police Fitness Coach · 100-year persimmon tree</p>
+        <div class="box-free">
+          <p><a href="/en/apps/#nainote">Nainote is free</a></p>
+          <a class="btn-s" href="https://play.google.com/store/apps/details?id=com.naoncare&amp;referrer=utm_source%3Dtelos_home%26utm_medium%3Dweb%26utm_campaign%3Den_elder_top" target="_blank" rel="noopener noreferrer">Get parent app</a>
+          <a class="btn-s" href="https://play.google.com/store/apps/details?id=com.naoncare.guardian&amp;referrer=utm_source%3Dtelos_home%26utm_medium%3Dweb%26utm_campaign%3Den_guardian_top" target="_blank" rel="noopener noreferrer">Get children's app</a>
+        </div>
       </div>
-      <p class="t-links"><a href="/en/apps/#nainote">More about Nainote</a><a href="https://app.telos.it.kr/" target="_blank" rel="noopener">Web version for iPhone</a></p>
     </div>
-  </article>
 
-  <a class="tile t-if" href="/en/game/" style="--i:2">
-    <img class="t-bg" src="/en/if/img/boulevard-1914-evening-1200.webp" srcset="/en/if/img/boulevard-1914-evening-800.webp 800w, /en/if/img/boulevard-1914-evening-1200.webp 1200w" sizes="(max-width: 1100px) 100vw, 58vw" alt="Scene artwork from IF: a wide city boulevard at dusk in 1914, with gas lamps" width="1200" height="675">
-    <div class="t-plate"><h2>IF (working title)</h2><span>An alternate history life sim · In development</span></div>
-  </a>
+    <a class="box b-game" href="/en/game/" style="--i:2">
+      <img class="box-bg" src="/en/if/img/boulevard-1914-evening-800.webp" srcset="/en/if/img/boulevard-1914-evening-800.webp 800w, /en/if/img/boulevard-1914-evening-1200.webp 1200w" sizes="(max-width: 640px) 50vw, 25vw" alt="" width="1200" height="675">
+      <span class="box-go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+      <div class="box-txt"><h2>Game</h2><p>IF (working title) · an alternate history life sim · in development</p></div>
+    </a>
 
-  <a class="tile t-crest" href="/en/invest/" style="--i:3">
-    <h2>CREST</h2>
-    <p class="t-what">A stock sell-signal subscription service</p>
-    <span class="signal" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-    <p class="t-op">Run by Naon, a separate business owned by our CEO</p>
-  </a>
+    <a class="box b-invest" href="/en/invest/" style="--i:3">
+      <span class="box-go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+      <span class="signal" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <div class="box-txt"><h2>Stocks</h2><p><span class="nb">CREST sell signals</span> · <span class="nb">Alex Kang's lectures</span></p><p class="box-op">Run by Naon, our CEO's separate business</p></div>
+    </a>
 
-  <a class="tile t-lecture" href="/en/invest/#lectures" style="--i:4">
-    <h2>Alex Kang</h2>
-    <p class="t-what">Our CEO's pen name · six books on stocks · a YouTube channel in Korean</p>
-    <svg class="play" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="none" stroke="currentColor" stroke-width="3"/><path d="M26 20 L46 32 L26 44 Z" fill="currentColor"/></svg>
-  </a>
+    <a class="box b-work" href="/en/work/" style="--i:4">
+      <span class="box-go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+      <svg class="box-art" viewBox="0 0 120 80" aria-hidden="true"><rect x="2" y="2" width="116" height="76" rx="8"/><path d="M2 18h116"/><circle cx="12" cy="10" r="2.5"/><circle cx="21" cy="10" r="2.5"/><circle cx="30" cy="10" r="2.5"/><path d="M46 36l-12 12 12 12M74 36l12 12-12 12M66 32l-12 32"/></svg>
+      <div class="box-txt"><h2>Work with us</h2><p>Apps · websites · work automation · Excel macros</p></div>
+    </a>
 
-  <a class="tile t-app c-kongdak" href="/en/apps/#app-kongdak" style="--i:5">
-    <img class="t-bg" src="/apps/kongdak-haru/hero.webp" alt="Kongdak Haru artwork" width="1024" height="500" loading="lazy">
-    <div class="t-plate"><h2>Kongdak Haru</h2><span>A pet, small tasks and mood notes</span></div>
-  </a>
-  <a class="tile t-app c-police" href="/en/apps/#app-police" style="--i:6">
-    <img class="t-bg" src="/images/home/police-train-1600.webp" srcset="/images/home/police-train-900.webp 900w, /images/home/police-train-1600.webp 1600w" sizes="(max-width: 1100px) 100vw, 58vw" alt="Police Fitness Coach artwork: a test taker jumping a hurdle in an indoor training hall" width="1600" height="1067" loading="lazy">
-    <div class="t-plate"><h2>Police Fitness Coach</h2><span>Training for the police fitness test</span></div>
-  </a>
-  <a class="tile t-app c-gam" href="/en/apps/#app-gam" style="--i:7">
-    <img class="t-bg" src="/images/home/gamnamu.webp" alt="The 100-year persimmon tree web tool: a tree with persimmons" width="720" height="378" loading="lazy">
-    <div class="t-plate"><h2>100-year persimmon tree</h2><span>Counting visits with your parents</span></div>
-  </a>
+    <a class="box b-blog" href="/blog/" hreflang="ko" style="--i:5">
+      <img class="box-bg" src="/images/home/blog-walk-900.webp" alt="" width="900" height="506" loading="lazy">
+      <span class="box-go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+      <div class="box-txt"><h2>Blog (Korean)</h2><p>Walking and health notes for older parents</p></div>
+    </a>
 
-  <a class="tile t-work" href="/en/work/" style="--i:8">
-    <div><h2>Work with us</h2>
-    <p class="t-what">Hire us, and we build it ourselves</p></div>
-    <ul class="t-list"><li>Apps and websites</li><li>Work automation</li><li>Excel macros (VBA)</li><li>Lecture inquiries</li></ul>
-  </a>
+    <a class="box b-about" href="/en/about/" style="--i:6">
+      <span class="box-go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+      <img class="box-logo" src="/images/logo_white.png" alt="" width="213" height="46">
+      <div class="box-txt"><h2>About</h2><p>Telos means an ultimate purpose</p></div>
+    </a>
+
+    <a class="box b-contact" href="/en/contact/" style="--i:7">
+      <span class="box-go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+      <svg class="box-art" viewBox="0 0 120 80" aria-hidden="true"><rect x="2" y="8" width="116" height="70" rx="8"/><path d="M4 12l56 38 56-38"/></svg>
+      <div class="box-txt"><h2>Contact</h2><p>+82 507-1393-5864<br>contact@telos.it.kr</p></div>
+    </a>
+  </div>
 </section>
 </main>
 
-<footer class="foot">
-  <div class="mark" aria-hidden="true"><span>T</span><span>E</span><span>L</span><span>O</span><span>S</span></div>
-  <div class="foot-grid">
-    <div class="foot-col">
-      <h3>Made by TELOS</h3>
-      <a href="/en/if/">IF (working title)</a>
-      <a href="/nainote/" hreflang="ko">Nainote (Korean)</a>
-      <a href="/apps/kongdak-haru/" hreflang="ko">Kongdak Haru (Korean)</a>
-      <a href="/apps/police-fitness/" hreflang="ko">Police Fitness Coach (Korean)</a>
-      <a href="/lab/gamnamu/" hreflang="ko">Persimmon tree (Korean)</a>
-    </div>
-    <div class="foot-col">
-      <h3>What we do</h3>
-      <a href="/en/work/">Work with us</a>
-      <a href="/en/invest/">CREST and Alex Kang</a>
-      <a href="https://www.youtube.com/@%EC%95%8C%EB%A0%89%EC%8A%A4%EA%B0%9579" target="_blank" rel="noopener">YouTube (Korean)</a>
-    </div>
-    <div class="foot-col">
-      <h3>Read</h3>
-      <a href="/blog/" hreflang="ko">Blog (Korean)</a>
+<footer class="foot-one">
+  <div class="fo-in">
+    <nav class="fo-links" aria-label="Legal">
       <a href="/install-parents/?utm_source=telos_home&amp;utm_medium=web&amp;utm_campaign=en_install_footer" hreflang="ko">Setup guide (Korean)</a>
-      <a href="/en/about/">About TELOS</a>
-      <a href="/" lang="ko" hreflang="ko">한국어 사이트</a>
-    </div>
-    <div class="foot-col">
-      <h3>Legal</h3>
-      <a href="/privacy.html" hreflang="ko">Privacy policy (Korean)</a>
+      <a href="/privacy.html" hreflang="ko"><b>Privacy policy (Korean)</b></a>
       <a href="/terms.html" hreflang="ko">Terms (Korean)</a>
       <a href="/location-terms.html" hreflang="ko">Location terms (Korean)</a>
       <a href="/opensource.html" hreflang="ko">Open source (Korean)</a>
-    </div>
-    <p class="foot-info">
-      <b>TELOS Co., Ltd.</b><br>
-      Sejong-si, Republic of Korea<br>
-      Business registration number 555-81-03578<br>
-      Phone +82 507-1393-5864 · Email contact@telos.it.kr<br>
-      Location-based service business report No. 1557<br>
-      Patent application <span class="nb">10-2025-0185553</span> (pending) · Trademark application <span class="nb">40-2026-0084603</span> (pending)
-    </p>
-  </div>
-  <div class="foot-last">
-    <p>&copy; 2026 TELOS Co., Ltd. All rights reserved.</p>
-    <a class="btn btn-light" href="#hero">Back to top</a>
+    </nav>
+    <p class="fo-info"><b>TELOS Co., Ltd.</b> · Sejong-si, Republic of Korea · <span class="nb">Business registration number 555-81-03578</span> · <span class="nb">Phone +82 507-1393-5864</span> · contact@telos.it.kr · <span class="nb">Location-based service business report No. 1557</span> · Patent application <span class="nb">10-2025-0185553</span> (pending) · Trademark application <span class="nb">40-2026-0084603</span> (pending) · &copy; 2026 TELOS Co., Ltd.</p>
   </div>
 </footer>
 

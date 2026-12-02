@@ -2,7 +2,9 @@
 <!--
 ================================================================================
  파일명: index.html · 주식회사 텔로스 회사 첫 화면
- 버전: 3.2.0 · 2026-12-01 메뉴 개편(대표 L-968 · L-969) · 첫 화면은 맨 위 박스 판(~ 일 맡기기)까지만
+ 버전: 3.3.0 · 2026-12-02 한 장 판(대표 L-973 「스크롤 거의 없이 한 장」) · 회사 한 줄 + 사업 박스 일곱 + 얇은 바닥글
+   큰 화면(1366×768 · 1440×900)은 스크롤 없음 · 휴대폰은 한두 번 밀면 끝 · 박스마다 그림 · 이름 · 한 줄
+ 이전: 3.2.0 · 2026-12-01 메뉴 개편(대표 L-968 · L-969)
  - 상단바 = 앱 · 게임 · 투자 · 외주 · 걷기 이야기 · 회사 소개 · ENGLISH · 문의하기 · 누르면 묶음마다 따로 쪽
    앱 /apps/(나이노트 · 콩닥하루 · 순환체력 코치 · 백 살 감나무) · 게임 /game/ · 투자 /invest/(크레스트 + 주식 강의)
    외주 /work/ · 회사 소개 /about/ · 문의하기 /contact/(자주 묻는 질문 포함) · 사이트 안 나이노트 링크는 /nainote/
@@ -93,10 +95,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </script>
 
 <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-<link rel="stylesheet" href="/css/home.css?v=20261201f">
+<link rel="stylesheet" href="/css/home.css?v=20261201g">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' font-weight='bold'>T</text></svg>">
 </head>
-<body class="t-home"><style>.skip-link{position:absolute;left:-9999px;top:8px;z-index:10000;padding:10px 16px;background:#111;color:#fff;font-weight:700;border-radius:6px;text-decoration:none}.skip-link:focus{left:8px}</style><a class="skip-link" href="#hero">본문 바로가기</a>
+<body class="t-home t-one"><style>.skip-link{position:absolute;left:-9999px;top:8px;z-index:10000;padding:10px 16px;background:#111;color:#fff;font-weight:700;border-radius:6px;text-decoration:none}.skip-link:focus{left:8px}</style><a class="skip-link" href="#hero">본문 바로가기</a>
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe title="Google Tag Manager" src="https://www.googletagmanager.com/ns.html?id=GTM-5MKCW6RM"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
@@ -125,126 +127,79 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </header>
 
 <main>
-<!-- ① 첫 화면: 텔로스 회사 메인 · 사업마다 박스 하나(색은 그 사업의 색) · 대표 바로잡음 2026-12-01 15:33 -->
-<section class="deck" id="hero" aria-labelledby="heroTitle">
-  <div class="tile t-intro" style="--i:0">
+<!-- 한 장 판(2026-12-02 · 대표 L-973): 회사 한 줄 + 사업 박스 일곱 · 박스마다 그림 · 이름 · 한 줄 · 누르면 그 쪽으로 -->
+<section class="one" id="hero" aria-labelledby="heroTitle">
+  <div class="one-head">
     <h1 id="heroTitle">텔로스가 <span class="nb">하는 일</span></h1>
-    <p class="intro-lead">주식회사 텔로스는 앱과 게임을 만들고, 앱 · 웹 · 업무 자동화를 맡아 만듭니다. 강윤혁 대표의 개인사업 <span class="nb">「나온」은</span> 주식 앱과 강의 서비스 크레스트를 운영합니다.</p>
-    <ul class="jump" aria-label="사업 바로가기">
-      <li><a href="/nainote/" style="--c:var(--c-nainote)">나이노트</a></li>
-      <li><a href="/game/" style="--c:var(--c-if-mark)">IF 게임</a></li>
-      <li><a href="/apps/kongdak-haru/" style="--c:var(--c-kongdak)">콩닥하루</a></li>
-      <li><a href="/apps/police-fitness/" style="--c:var(--c-police)">순환체력 코치</a></li>
-      <li><a href="/lab/gamnamu/" style="--c:var(--c-gam)">백 살 감나무</a></li>
-      <li><a href="/invest/" style="--c:var(--c-crest-mark)">크레스트</a></li>
-      <li><a href="/invest/#lectures" style="--c:var(--c-lecture)">주식 강의</a></li>
-      <li><a href="/work/" style="--c:var(--c-work)">일 맡기기</a></li>
-    </ul>
-    <div class="intro-acts">
-      <a class="btn btn-light" href="/contact/">문의하기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-      <a class="tlink" href="/about/">회사 소개</a>
-    </div>
+    <p>주식회사 텔로스는 앱과 게임을 만들고, 앱 · 웹 · 업무 자동화를 맡아 만듭니다.</p>
   </div>
 
-  <article class="tile t-nai" aria-labelledby="tNai" style="--i:1">
-    <img class="t-bg" src="/images/home/nainote-walk-1600.webp" srcset="/images/home/nainote-walk-900.webp 900w, /images/home/nainote-walk-1600.webp 1600w" sizes="(max-width: 1100px) 100vw, 60vw" alt="나이노트 대표 그림 · 봄 공원 길을 걷는 어르신" width="1600" height="1067" fetchpriority="high">
-    <div class="t-body">
-      <h2 id="tNai">나이노트</h2>
-      <p class="t-what">부모님 걷기 앱 · 안드로이드</p>
-      <p>부모님 걷기를 매일 재어 그분의 평소와 비교하고, 달라지면 자녀에게 알려 드립니다. <b>무료입니다.</b></p>
-      <div class="t-acts">
-        <a class="btn btn-light" href="https://play.google.com/store/apps/details?id=com.naoncare&amp;referrer=utm_source%3Dtelos_home%26utm_medium%3Dweb%26utm_campaign%3Dhome_elder_top" target="_blank" rel="noopener noreferrer">어르신 앱 받기</a>
-        <a class="btn btn-ghost" href="https://play.google.com/store/apps/details?id=com.naoncare.guardian&amp;referrer=utm_source%3Dtelos_home%26utm_medium%3Dweb%26utm_campaign%3Dhome_guardian_top" target="_blank" rel="noopener noreferrer">자녀 앱 받기</a>
+  <div class="boxes">
+    <div class="box b-apps" style="--i:1">
+      <img class="box-bg" src="/images/home/nainote-walk-1600.webp" srcset="/images/home/nainote-walk-900.webp 900w, /images/home/nainote-walk-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" alt="나이노트 대표 그림 · 봄 공원 길을 걷는 어르신" width="1600" height="1067" fetchpriority="high">
+      <span class="box-go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+      <div class="box-txt">
+        <h2><a class="box-link" href="/apps/">앱</a></h2>
+        <p>나이노트 · 콩닥하루 · 순환체력 코치 · 백 살 감나무</p>
+        <div class="box-free">
+          <p><a href="/nainote/">나이노트는 무료입니다</a></p>
+          <a class="btn-s" href="https://play.google.com/store/apps/details?id=com.naoncare&amp;referrer=utm_source%3Dtelos_home%26utm_medium%3Dweb%26utm_campaign%3Dhome_elder_top" target="_blank" rel="noopener noreferrer">어르신 앱 받기</a>
+          <a class="btn-s" href="https://play.google.com/store/apps/details?id=com.naoncare.guardian&amp;referrer=utm_source%3Dtelos_home%26utm_medium%3Dweb%26utm_campaign%3Dhome_guardian_top" target="_blank" rel="noopener noreferrer">자녀 앱 받기</a>
+        </div>
       </div>
-      <p class="t-links"><a href="/nainote/">나이노트 자세히</a><a href="https://app.telos.it.kr/" target="_blank" rel="noopener">아이폰 자녀 웹판</a></p>
     </div>
-  </article>
 
-  <a class="tile t-if" href="/game/" style="--i:2">
-    <img class="t-bg" src="/en/if/img/boulevard-1914-evening-1200.webp" srcset="/en/if/img/boulevard-1914-evening-800.webp 800w, /en/if/img/boulevard-1914-evening-1200.webp 1200w" sizes="(max-width: 1100px) 100vw, 58vw" alt="게임 IF 장면 그림 · 1914년 저녁, 가로등이 켜진 큰길" width="1200" height="675">
-    <div class="t-plate"><h2>IF (가제)</h2><span>대체역사 인생 게임 · 개발 중</span></div>
-  </a>
+    <a class="box b-game" href="/game/" style="--i:2">
+      <img class="box-bg" src="/en/if/img/boulevard-1914-evening-800.webp" srcset="/en/if/img/boulevard-1914-evening-800.webp 800w, /en/if/img/boulevard-1914-evening-1200.webp 1200w" sizes="(max-width: 640px) 50vw, 25vw" alt="" width="1200" height="675">
+      <span class="box-go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+      <div class="box-txt"><h2>게임</h2><p>IF(가제) · <span class="nb">대체역사 인생 게임</span> · <span class="nb">개발 중</span></p></div>
+    </a>
 
-  <a class="tile t-crest" href="/invest/" style="--i:3">
-    <h2>크레스트</h2>
-    <p class="t-what">주식 앱 「매도의 기술」 · 주식 · 코인 매도 신호 점검</p>
-    <span class="signal" aria-hidden="true"><i>안전</i><i>주의</i><i>경고</i><i>위험</i></span>
-    <p class="t-op">운영 · 나온(대표 개인사업)</p>
-  </a>
+    <a class="box b-invest" href="/invest/" style="--i:3">
+      <span class="box-go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+      <span class="signal" aria-hidden="true"><i>안전</i><i>주의</i><i>경고</i><i>위험</i></span>
+      <div class="box-txt"><h2>투자</h2><p><span class="nb">주식 앱 크레스트</span> · <span class="nb">주식 강의</span></p><p class="box-op">운영 · 나온(대표 개인사업)</p></div>
+    </a>
 
-  <a class="tile t-lecture" href="/invest/#lectures" style="--i:4">
-    <h2>주식 강의</h2>
-    <p class="t-what">크레스트 동영상 강의 · 유튜브 「알렉스강」</p>
-    <svg class="play" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="none" stroke="currentColor" stroke-width="3"/><path d="M26 20 L46 32 L26 44 Z" fill="currentColor"/></svg>
-  </a>
+    <a class="box b-work" href="/work/" style="--i:4">
+      <span class="box-go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+      <svg class="box-art" viewBox="0 0 120 80" aria-hidden="true"><rect x="2" y="2" width="116" height="76" rx="8"/><path d="M2 18h116"/><circle cx="12" cy="10" r="2.5"/><circle cx="21" cy="10" r="2.5"/><circle cx="30" cy="10" r="2.5"/><path d="M46 36l-12 12 12 12M74 36l12 12-12 12M66 32l-12 32"/></svg>
+      <div class="box-txt"><h2>외주</h2><p><span class="nb">앱 · 웹 개발</span> · <span class="nb">업무 자동화</span> · <span class="nb">엑셀 매크로</span></p></div>
+    </a>
 
-  <a class="tile t-app c-kongdak" href="/apps/kongdak-haru/" style="--i:5">
-    <img class="t-bg" src="/apps/kongdak-haru/hero.webp" alt="콩닥하루 대표 그림" width="1024" height="500" loading="lazy">
-    <div class="t-plate"><h2>콩닥하루</h2><span>작은 할 일과 기분 기록</span></div>
-  </a>
-  <a class="tile t-app c-police" href="/apps/police-fitness/" style="--i:6">
-    <img class="t-bg" src="/images/home/police-train-1600.webp" srcset="/images/home/police-train-900.webp 900w, /images/home/police-train-1600.webp 1600w" sizes="(max-width: 1100px) 100vw, 58vw" alt="순환체력 코치 대표 그림 · 실내 훈련장에서 허들을 넘는 수험생" width="1600" height="1067" loading="lazy">
-    <div class="t-plate"><h2>순환체력 코치</h2><span>경찰 체력검사 훈련 앱</span></div>
-  </a>
-  <a class="tile t-app c-gam" href="/lab/gamnamu/" style="--i:7">
-    <img class="t-bg" src="/images/home/gamnamu.webp" alt="백 살 감나무 화면 · 감이 열린 나무 그림" width="720" height="378" loading="lazy">
-    <div class="t-plate"><h2>백 살 감나무</h2><span>부모님 뵐 횟수 헤아리기</span></div>
-  </a>
+    <a class="box b-blog" href="/blog/" style="--i:5">
+      <img class="box-bg" src="/images/home/blog-walk-900.webp" alt="" width="900" height="506" loading="lazy">
+      <span class="box-go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+      <div class="box-txt"><h2>걷기 이야기</h2><p>어르신 걷기 · 건강 연구를 쉽게 풀어 쓴 글</p></div>
+    </a>
 
-  <a class="tile t-work" href="/work/" style="--i:8">
-    <div><h2>일 맡기기</h2>
-    <p class="t-what">맡겨 주시면 직접 만듭니다</p></div>
-    <ul class="t-list"><li>앱 · 웹 개발</li><li>업무 자동화</li><li>엑셀 매크로(VBA)</li><li>강의 문의</li></ul>
-  </a>
+    <a class="box b-about" href="/about/" style="--i:6">
+      <span class="box-go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+      <img class="box-logo" src="/images/logo_white.png" alt="" width="213" height="46">
+      <div class="box-txt"><h2>회사 소개</h2><p>텔로스는 <span class="nb">「궁극의 목적」이라는</span> 뜻입니다</p></div>
+    </a>
+
+    <a class="box b-contact" href="/contact/" style="--i:7">
+      <span class="box-go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+      <svg class="box-art" viewBox="0 0 120 80" aria-hidden="true"><rect x="2" y="8" width="116" height="70" rx="8"/><path d="M4 12l56 38 56-38"/></svg>
+      <div class="box-txt"><h2>문의하기</h2><p>전화 0507-1393-5864<br>contact@telos.it.kr</p></div>
+    </a>
+  </div>
 </section>
 </main>
 
-<footer class="foot">
-  <div class="mark" aria-hidden="true"><span>T</span><span>E</span><span>L</span><span>O</span><span>S</span></div>
-  <div class="foot-grid">
-    <div class="foot-col">
-      <h3>만든 것</h3>
-      <a href="/nainote/">나이노트</a>
-      <a href="/apps/kongdak-haru/">콩닥하루</a>
-      <a href="/apps/police-fitness/">순환체력 코치</a>
-      <a href="/lab/gamnamu/">백 살 감나무</a>
-      <a href="/game/">IF 게임</a>
-    </div>
-    <div class="foot-col">
-      <h3>하는 일</h3>
-      <a href="/work/">일 맡기기</a>
-      <a href="/invest/">주식 앱 · 강의(크레스트)</a>
-      <a href="https://www.youtube.com/@%EC%95%8C%EB%A0%89%EC%8A%A4%EA%B0%9579" target="_blank" rel="noopener">유튜브 「알렉스강」</a>
-    </div>
-    <div class="foot-col">
-      <h3>읽을거리</h3>
-      <a href="/blog/">걷기 이야기</a>
+<footer class="foot-one">
+  <div class="fo-in">
+    <nav class="fo-links" aria-label="약관 · 고지">
       <a href="/install-parents/?utm_source=telos_home&amp;utm_medium=web&amp;utm_campaign=home_install_footer">설치 안내 한 장</a>
       <a href="/guide/parents-steps/">부모님 폰 설정 순서</a>
-      <a href="/about/">회사 소개</a>
-      <a href="/en/" lang="en" hreflang="en">English</a>
-    </div>
-    <div class="foot-col">
-      <h3>약관 · 고지</h3>
-      <a href="/privacy.html">개인정보처리방침</a>
+      <a href="/privacy.html"><b>개인정보처리방침</b></a>
       <a href="/terms.html">이용약관</a>
       <a href="/location-terms.html">위치기반서비스 이용약관</a>
       <a href="/notice.html">공고</a>
       <a href="/opensource.html">오픈소스 고지</a>
-    </div>
-    <p class="foot-info">
-      <b>주식회사 텔로스 / TELOS Co., Ltd.</b><br>
-      대표 강윤혁 · 사업자등록번호 555-81-03578<br>
-      세종특별자치시 마음안1로 139<br>
-      전화 0507-1393-5864 · 전자우편 contact@telos.it.kr<br>
-      위치기반서비스사업 신고번호 : 제1557호 (2026-09-14, 방송미디어통신위원회)<br>
-      위치정보관리책임자 : 강윤혁 (contact@telos.it.kr)<br>
-      특허 출원(10-2025-0185553) · 상표 「텔로스 TELOS」 출원(40-2026-0084603)
-    </p>
-  </div>
-  <div class="foot-last">
-    <p>&copy; 2026 TELOS Co., Ltd. All rights reserved.</p>
-    <a class="btn btn-light" href="#hero">맨 위로</a>
+    </nav>
+    <p class="fo-info"><b>주식회사 텔로스</b> · 대표 강윤혁 · <span class="nb">사업자등록번호 555-81-03578</span> · <span class="nb">세종특별자치시 마음안1로 139</span> · <span class="nb">전화 0507-1393-5864</span> · contact@telos.it.kr · <span class="nb">위치기반서비스사업 신고 제1557호</span> · <span class="nb">위치정보관리책임자 강윤혁</span> · <span class="nb">특허 출원 10-2025-0185553</span> · <span class="nb">상표 「텔로스 TELOS」 출원 40-2026-0084603</span> · &copy; 2026 TELOS Co., Ltd.</p>
   </div>
 </footer>
 
