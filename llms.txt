@@ -30,13 +30,14 @@
 - [걷기 건강 이야기 전체](https://www.telos.it.kr/blog/): 어르신 건강과 걷기에 관한 연구와 책을 쉽게 풀어 쓴 이야기. 걷기, 뇌 건강, 마음 건강, 생활 습관까지 매일 새 글을 올립니다.
 - [걷기 상식](https://www.telos.it.kr/blog/category/walking-basics/): 글 14편
 - [뇌 건강](https://www.telos.it.kr/blog/category/brain/): 글 9편
-- [마음 건강](https://www.telos.it.kr/blog/category/mind/): 글 13편
+- [마음 건강](https://www.telos.it.kr/blog/category/mind/): 글 14편
 - [몸 건강](https://www.telos.it.kr/blog/category/body/): 글 33편
 - [생활 습관](https://www.telos.it.kr/blog/category/habits/): 글 24편
 - [책 이야기](https://www.telos.it.kr/blog/category/books/): 글 1편
 - [텔로스 앱](https://www.telos.it.kr/blog/category/telos-apps/): 글 2편
 
 ## 글 (최근 순)
+- [부모님 숲길 걷기 효과, 혈압과 마음에 도움이 될까요?](https://www.telos.it.kr/blog/forest-walking-for-older-parents/): 부모님 숲길 걷기 효과를 연구로 살펴봤어요. 60세 넘은 어르신 연구 10편의 결과와 아직 알 수 없는 점, 오늘 해 볼 걸음을 정리했어요. (2026-12-05)
 - [부모님 계단 오르기 운동, 하루 5분이면 될까요?](https://www.telos.it.kr/blog/stair-climbing-five-minutes-a-day-for-parents/): 부모님 계단 오르기 운동은 하루 몇 분이 좋을까요? 연구 24건 검토와 성인 12,095명 분석에서 본 시간과 변화를 쉬운 말로 풀었어요. (2026-12-02)
 - [부모님 변비, 걷기 운동이 도움이 될까요](https://www.telos.it.kr/blog/constipation-exercise-for-older-parents/): 부모님 변비가 걱정이라면 걷기 같은 운동을 살펴보세요. 시험 9건을 모은 연구에서는 증상 개선과 관련이 있었지만 한계도 컸어요. (2026-11-30)
 - [잠 못 드시는 부모님, 요가·태극권·걷기 가운데 뭘까요](https://www.telos.it.kr/blog/parents-insomnia-yoga-taichi-walking/): 밤에 뒤척이는 부모님께 어떤 움직임이 좋을지 궁금하신가요. 불면이 있는 어른을 대상으로 요가, 태극권, 걷기를 비교한 연구를 쉬운 말로 정리했어요. (2026-11-28)
