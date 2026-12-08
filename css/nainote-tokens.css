@@ -1,0 +1,146 @@
+/*
+================================================================================
+ 나이노트 소개(/nainote/) 전용 · 색 12 · 글자 크기 6단계 토큰 (2026-12-08 · D10 · D11)
+ 규칙 = _tools/design/nainote/DESIGN_RULES.md
+ 공용 style.css(136쪽이 함께 씀)는 그대로 두고, 이 화면에서만 style.css 뒤에 불러 덮는다.
+ 배치 · 간격 · 글은 바꾸지 않는다. 색과 글자 크기만 토큰으로 모은다.
+================================================================================
+*/
+body.home {
+    /* 색 12 */
+    --c-white: #ffffff;
+    --c-navy: #08202f;
+    --c-text: #47546a;
+    --c-mint: #46cfb3;
+    --c-accent: #157a66;
+    --c-mint-soft: #e3f7f2;
+    --c-surface: #f5f8f9;
+    --c-line: #e6edf0;
+    --c-on-dark: rgba(255, 255, 255, 0.75);
+    --c-line-dark: rgba(255, 255, 255, 0.14);
+    --c-up: #2f6fd1;
+    --c-down: #c94848;
+
+    /* 글자 크기 6단계 · PC */
+    --fs-xs: 13px;
+    --fs-sm: 15px;
+    --fs-md: 17px;
+    --fs-lg: 20px;
+    --fs-xl: 40px;
+    --fs-hero: 56px;
+    --fs-lead: var(--fs-lg);
+
+    /* 공용 변수를 이 화면에서만 토큰으로 다시 묶는다 */
+    --color-primary: var(--c-navy);
+    --color-primary-dark: var(--c-navy);
+    --color-bg-dark: var(--c-navy);
+    --color-text: var(--c-navy);
+    --color-text-light: var(--c-text);
+    --color-text-muted: var(--c-text);
+    --color-ink: var(--c-navy);
+    --color-navy-deep: var(--c-navy);
+    --color-mint: var(--c-mint);
+    --color-mint-dark: var(--c-accent);
+    --color-mint-soft: var(--c-mint-soft);
+    --color-care: var(--c-accent);
+    --color-care-dark: var(--c-accent);
+    --color-care-light: var(--c-mint-soft);
+    --color-border: var(--c-line);
+    --color-border-light: var(--c-line);
+    --color-bg-light: var(--c-surface);
+    --color-bg-soft: var(--c-surface);
+
+    font-size: var(--fs-md);
+    color: var(--c-navy);
+}
+@media (max-width: 1024px) {
+    body.home { --fs-xl: 36px; --fs-hero: 46px; }
+}
+@media (max-width: 768px) {
+    body.home { --fs-sm: 15px; --fs-md: 16px; --fs-xl: 28px; --fs-hero: 32px; --fs-lead: var(--fs-md); }
+}
+
+/* ---------- 색 ---------- */
+.home .header, .home .trust-stat + .trust-stat, .home .compare-card, .home .footer-main { border-color: var(--c-line-dark); }
+.home .header.scrolled, .home .nav, .home .compare, .home .footer { background-color: var(--c-navy); }
+.home .nav-list a, .home .header.scrolled .nav-list a, .home .hero-subtitle, .home .hero-checks li,
+.home .hero-scroll-hint, .home .compare-limit, .home .audience-card-dark .audience-points li,
+.home .trust-stat-label { color: var(--c-on-dark); }
+/* 사진 위 설명 글은 흰색 그대로(사진 밝은 곳에서도 읽히게) */
+.home .band-desc, .home .cta-desc { color: var(--c-white); }
+.home .compare-limit { border-bottom-color: var(--c-line-dark); }
+.home .btn-primary:hover { background: var(--c-mint); filter: brightness(1.06); }
+.home .btn-ghost, .home .btn-ghost:hover { background: transparent; border-color: var(--c-line-dark); }
+.home .btn-ghost:hover { border-color: var(--c-on-dark); }
+.home .compare-card { background: transparent; }
+.home .hero-chip { background: var(--c-white); }
+.home .hero-chip-ring { background: conic-gradient(var(--c-mint) 0 68%, var(--c-line) 68% 100%); }
+.home .hero-chip-ring::after, .home .process-num { background: var(--c-white); }
+.home .hero-scroll-hint .scroll-line { background: var(--c-mint); }
+.home .section-lead, .home .problem-card-src, .home .health-shot figcaption, .home .health-foot { color: var(--c-text); }
+.home .company-apps, .home .health-items b { color: var(--c-navy); }
+.home .problem-card, .home .feature-card, .home .trust-card, .home .audience-card,
+.home .flow-step, .home .health-items li, .home .health-note, .home .faq-item, .home .health-shot img { border-color: var(--c-line); }
+.home .health-note { border-left-color: var(--c-mint); }
+.home .problem-card:hover, .home .feature-card:hover, .home .trust-card:hover, .home .faq-item[open] { border-color: var(--c-mint); }
+
+/* 장식 고리: 테두리 대신 같은 모습의 그라데이션으로(색 수를 늘리지 않음) */
+.home .hero-glow::after { border: none;
+    background: radial-gradient(circle closest-side, transparent calc(100% - 130px), rgba(255, 255, 255, 0.025) calc(100% - 130px)); }
+.home .problem::before { border: none;
+    background: radial-gradient(circle closest-side, transparent calc(100% - 110px), rgba(70, 207, 179, 0.07) calc(100% - 110px)); }
+
+/* 걷기 판정 넷: 연한 바탕 + 자녀 앱과 같은 뜻 색 글자 · 테두리(새 색 없음 · D8 검수 2회 반영) */
+.home .health-state { background: var(--c-surface); border: 1px solid var(--c-text); }
+.home .health-state.is-up { border-color: var(--c-up); }
+.home .health-state.is-up b { color: var(--c-up); }
+.home .health-state.is-keep { border-color: var(--c-accent); }
+.home .health-state.is-keep b { color: var(--c-accent); }
+.home .health-state.is-down { border-color: var(--c-down); }
+.home .health-state.is-down b { color: var(--c-down); }
+.home .health-state.is-rest b { color: var(--c-text); }
+
+/* 연락 창(누를 때만 뜸) */
+.home .telos-modal-title, .home .telos-modal-email-text { color: var(--c-navy); }
+.home .telos-modal-desc, .home .telos-modal-hint, .home .telos-modal-close { color: var(--c-text); }
+.home .telos-modal-email-row { background: var(--c-surface); border-color: var(--c-line); }
+.home .telos-modal-close:hover { background: var(--c-surface); color: var(--c-navy); }
+.home .telos-modal-copy-btn { background: var(--c-navy); color: var(--c-white); }
+.home .telos-modal-copy-btn:hover { background: var(--c-navy); filter: brightness(1.3); }
+.home .telos-modal-copy-btn.is-copied { background: var(--c-accent); }
+
+/* ---------- 글자 크기 6단계 ---------- */
+.home .hero-scroll-hint span, .home .hero-tagline, .home .section-label, .home .problem-card-src,
+.home .hero-chip-text small, .home .process-num, .home .meta-label, .home .footer-ip, .home .footer-bizinfo,
+.home .footer-copyright, .home .health-shot figcaption, .home .health-foot,
+.home .audience-badge, .home .trust-card-meta, .home .telos-modal-hint, .home .telos-modal-copy-btn { font-size: var(--fs-xs); }
+
+.home .trust-stat-label, .home .hero-checks li, .home .health-state span, .home .health-items li,
+.home .footer-company, .home .footer-links, .home .footer-links a, .home .footer-linkbtn, .home .health-note p,
+.home .nav-list a, .home .btn.btn-sm, .home .compare-type, .home .flow-desc, .home .compare-limit, .home .process-desc,
+.home .trust-card-desc, .home .telos-modal-desc, .home .telos-modal-email-text { font-size: var(--fs-sm); }
+/* 글 안에 적힌 15px 두 곳(HTML 은 그대로 둠) */
+.home .hero-install-link, .home .company-apps { font-size: var(--fs-sm) !important; }
+
+.home .btn, .home .trust-stat-unit, .home .hero-chip-text b, .home .problem-card-desc, .home .health-items b, .home .feature-desc,
+.home .compare-ours, .home .audience-points li, .home .faq-q, .home .faq-a p, .home .skip-link { font-size: var(--fs-md); }
+
+.home .section-lead, .home .hero-subtitle, .home .band-desc, .home .cta-desc, .home .meta-value { font-size: var(--fs-lead); }
+
+.home .flow-title, .home .trust-card-title, .home .health-subtitle, .home .hero-chip-bottom b,
+.home .problem-card-title, .home .flow-num, .home .health-state b, .home .process-title, .home .feature-title,
+.home .audience-title, .home .problem-note, .home .company-lead, .home .telos-modal-title,
+.home .footer-logo, .home .logo-text { font-size: var(--fs-lg); }
+
+.home .problem-card-stat, .home .band-title, .home .cta-title, .home .trust-stat-num, .home .section-title { font-size: var(--fs-xl); }
+
+.home .flow-step:not(:last-child)::after, .home .faq-q::after { font-size: var(--fs-lg); }
+
+.home .hero-title { font-size: var(--fs-hero); }
+
+@media (max-width: 768px) {
+    .home .nav-list a { font-size: var(--fs-md); }
+    .home .hero-chip-text b { font-size: var(--fs-sm); }
+    .home .hero-chip-bottom b { font-size: var(--fs-lg); }
+    .home .problem::before { background: radial-gradient(circle closest-side, transparent calc(100% - 70px), rgba(70, 207, 179, 0.07) calc(100% - 70px)); }
+}
