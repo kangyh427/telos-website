@@ -30,13 +30,14 @@
 - [걷기 건강 이야기 전체](https://www.telos.it.kr/blog/): 어르신 건강과 걷기에 관한 연구와 책을 쉽게 풀어 쓴 이야기. 걷기, 뇌 건강, 마음 건강, 생활 습관까지 매일 새 글을 올립니다.
 - [걷기 상식](https://www.telos.it.kr/blog/category/walking-basics/): 글 14편
 - [뇌 건강](https://www.telos.it.kr/blog/category/brain/): 글 9편
-- [마음 건강](https://www.telos.it.kr/blog/category/mind/): 글 15편
+- [마음 건강](https://www.telos.it.kr/blog/category/mind/): 글 16편
 - [몸 건강](https://www.telos.it.kr/blog/category/body/): 글 35편
 - [생활 습관](https://www.telos.it.kr/blog/category/habits/): 글 25편
 - [책 이야기](https://www.telos.it.kr/blog/category/books/): 글 1편
 - [텔로스 앱](https://www.telos.it.kr/blog/category/telos-apps/): 글 2편
 
 ## 글 (최근 순)
+- [마음이 가라앉은 부모님, 걷기는 얼마나 해야 도움이 될까요](https://www.telos.it.kr/blog/how-much-exercise-for-parents-low-mood/): 어르신의 우울한 기분과 운동량을 다룬 연구를 쉽게 풀었어요. 걷기는 적은 양에서도 도움이 됐다는 분석을 살펴봅니다. (2026-12-10)
 - [낙상 예방 운동 교실, 다니면 정말 덜 넘어지실까요](https://www.telos.it.kr/blog/fall-prevention-exercise-class-parents/): 운동 교실에 다니시는 부모님, 정말 덜 넘어지실까요? 낙상 예방 운동의 근거와 효과가 안 보인 연구, 오늘 해 볼 작은 걸음을 정리했어요. (2026-12-09)
 - [혼자 식사하시는 부모님, 외로움이 밥상에도 올까요](https://www.telos.it.kr/blog/eating-alone-loneliness-older-parents/): 혼자 식사하시는 부모님이 걱정된다면, 외로움과 식습관의 관계를 살핀 연구와 전화로 부드럽게 여쭙는 법, 오늘 해 볼 작은 걸음을 읽어 보세요. (2026-12-08)
 - [고혈압 부모님 근력 운동, 해도 괜찮을까요?](https://www.telos.it.kr/blog/strength-training-blood-pressure-for-parents/): 고혈압이 있는 부모님도 근력 운동을 해도 될지, 60세 이상을 살핀 연구가 알려 준 혈압 변화와 안전하게 시작하는 방법을 쉽게 정리했어요. (2026-12-07)
