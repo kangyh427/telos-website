@@ -28,7 +28,7 @@
 
 ## 블로그 분류
 - [걷기 건강 이야기 전체](https://www.telos.it.kr/blog/): 어르신 건강과 걷기에 관한 연구와 책을 쉽게 풀어 쓴 이야기. 걷기, 뇌 건강, 마음 건강, 생활 습관까지 매일 새 글을 올립니다.
-- [걷기 상식](https://www.telos.it.kr/blog/category/walking-basics/): 글 15편
+- [걷기 상식](https://www.telos.it.kr/blog/category/walking-basics/): 글 16편
 - [뇌 건강](https://www.telos.it.kr/blog/category/brain/): 글 9편
 - [마음 건강](https://www.telos.it.kr/blog/category/mind/): 글 16편
 - [몸 건강](https://www.telos.it.kr/blog/category/body/): 글 35편
@@ -37,6 +37,7 @@
 - [텔로스 앱](https://www.telos.it.kr/blog/category/telos-apps/): 글 2편
 
 ## 글 (최근 순)
+- [부모님 발 문제와 넘어짐, 신발 전에 발부터 살펴볼까요](https://www.telos.it.kr/blog/older-foot-problems-and-falls/): 부모님 발 문제와 넘어짐은 어떻게 이어질까요? 어르신 발 문제 리뷰와 낙상 연구를 바탕으로 신발 전에 발부터 살피는 법을 정리했어요. (2026-12-15)
 - [겨울 실내 온도, 부모님 집은 몇 도면 될까요](https://www.telos.it.kr/blog/winter-indoor-temperature-for-parents/): 겨울 실내 온도를 어떻게 살펴보면 좋을까요? 영국의 문헌 고찰과 어르신 대상 단기 난방 시험을 바탕으로 무리 없는 실천을 정리했어요. (2026-12-14)
 - [겨울 실내 생활이 긴 부모님, 낮의 밝은 빛이 잠에 도움 될까요](https://www.telos.it.kr/blog/indoor-daylight-sleep-for-parents-in-winter/): 겨울 실내 생활이 길어진 부모님의 잠이 걱정될 때, 집 안 조명과 낮빛을 살핀 연구가 어디까지 알려 주는지와 오늘 해 볼 작은 걸음을 정리했어요. (2026-12-12)
 - [혈압·당뇨가 있는 부모님, 주말에 몰아서 걸어도 될까요](https://www.telos.it.kr/blog/weekend-walking-blood-pressure-diabetes-parents/): 혈압이나 당뇨가 있는 부모님이 주말에 몰아서 운동하면 어떨까요? 5만 명 넘게 지켜본 연구들이 말한 것과 말하지 못한 것을 쉽게 풀었어요. (2026-12-11)
